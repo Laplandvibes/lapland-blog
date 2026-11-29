@@ -293,10 +293,6 @@ export default function Post() {
     description: (seoMeta && (seoMeta.description[lang] ?? seoMeta.description.en)) ?? post?.excerpt ?? 'Story on Lapland.blog',
     image: ogImage,
     canonical: seoSlug ? canonicalUrl(`/post/${seoSlug}`) : canonicalUrl('/'),
-    type: post ? 'article' : 'website',
-    publishedAt: post?.publishedAt,
-    modifiedAt: post?.publishedAt,
-    author: (post && authors[post.author]?.name) || vesa.name,
     tags: post?.tags ? [...post.tags, ...hashtags] : hashtags,
   });
 

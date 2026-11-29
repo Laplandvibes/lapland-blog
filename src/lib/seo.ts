@@ -10,10 +10,6 @@ interface SeoOptions {
   image?: string;
   /** Path-only canonical (no locale prefix). When omitted, no canonical/hreflang is emitted. */
   canonical?: string;
-  type?: 'website' | 'article';
-  publishedAt?: string;
-  modifiedAt?: string;
-  author?: string;
   tags?: string[];
   jsonLd?: object | object[];
 }
@@ -93,10 +89,6 @@ export function useSeo(opts: SeoOptions) {
     description,
     image = DEFAULT_IMAGE,
     canonical,
-    type = 'website',
-    publishedAt,
-    modifiedAt,
-    author,
     tags,
     jsonLd,
   } = opts;
@@ -125,7 +117,10 @@ export function useSeo(opts: SeoOptions) {
     setMeta('property', 'og:description', description);
     const ogImage = LANDED?.og && LANDED.path === window.location.pathname ? LANDED.og : image;
     setMeta('property', 'og:image', ogImage);
-    setMeta('property', 'og:type', type);
+    // og:type ja article:*-tagit EIVÄT täällä (29.11.2026): esirenderöity HTML kirjoittaa og:type=website eikä
+    // article:*-tageja, ja Facebook lukee vain staattisen HTML:n, joten jutun "article" + julkaisupäivä + kirjoittaja +
+    // avainsanat olivat tageja ilman lukijaa (gate:og-js "korvattu" og:type + "vain-js" article:* jutuilla). Googlen
+    // jutun tiedot (julkaisupäivä, kirjoittaja) tulevat BlogPosting-JSON-LD:stä (Post.tsx blogPostingSchema).
     // og:site_name EI täällä (8.10.2026): esirenderöijä kirjoittaa sen buildin --siteName-lipusta ("LaplandBlog"),
     // ja tämä vaihtoi sen jokaisella sivulla muotoon "Lapland.blog" (gate:og-js "korvattu" 134/134). Nimi päätetään
     // yhdessä paikassa: package.jsonin build-skriptin --siteName.
@@ -139,21 +134,6 @@ export function useSeo(opts: SeoOptions) {
     setMeta('name', 'twitter:title', title);
     setMeta('name', 'twitter:description', description);
     setMeta('name', 'twitter:image', ogImage);
-
-    if (type === 'article') {
-      if (publishedAt) setMeta('property', 'article:published_time', publishedAt);
-      if (modifiedAt) setMeta('property', 'article:modified_time', modifiedAt);
-      if (author) setMeta('property', 'article:author', author);
-      if (tags) {
-        document.querySelectorAll('meta[property="article:tag"]').forEach((el) => el.remove());
-        tags.forEach((tag) => {
-          const el = document.createElement('meta');
-          el.setAttribute('property', 'article:tag');
-          el.setAttribute('content', tag);
-          document.head.appendChild(el);
-        });
-      }
-    }
 
     if (tags && tags.length > 0) {
       setMeta('name', 'keywords', tags.join(', '));
@@ -206,7 +186,7 @@ export function useSeo(opts: SeoOptions) {
         document.head.appendChild(s);
       });
     }
-  }, [title, description, image, canonical, type, publishedAt, modifiedAt, author, tags, lang, jsonLd]);
+  }, [title, description, image, canonical, tags, lang, jsonLd]);
 }
 
 function setMeta(attr: 'name' | 'property', key: string, value: string) {
