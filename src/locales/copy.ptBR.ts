@@ -85,7 +85,7 @@ const ptBR: SectionCopy = {
       cta: 'Adicionar a primeira foto',
       cta2: 'Ver um exemplo',
       fine: 'É grátis e não precisa baixar nenhum app.',
-      wallCredit: 'Fotos: viagem da LaplandVibes, outubro de 2026. Temperaturas: Instituto Meteorológico Finlandês, no momento de cada foto.',
+      wallCredit: 'Fotos: viagem do LaplandVibes, outubro de 2026. Temperaturas: Instituto Meteorológico Finlandês, no momento de cada foto.',
       placeUtsjoki: 'Utsjoki',
       placeKevo: 'Kevo',
       placeKemijarvi: 'Kemijärvi',
