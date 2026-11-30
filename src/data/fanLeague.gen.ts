@@ -4,8 +4,8 @@ import type { FanLeagueData } from './fanLeague';
 export const FAN_LEAGUE: FanLeagueData = /*JSON*/{
  "month": "2026-11",
  "from": "2026-11-01",
- "to": "2026-11-23",
- "updated": "2026-11-23",
+ "to": "2026-11-30",
+ "updated": "2026-11-30",
  "final": false,
  "sites": 29,
  "rows": [
@@ -21,37 +21,37 @@ export const FAN_LEAGUE: FanLeagueData = /*JSON*/{
   },
   {
    "c": "DE",
-   "i": 18,
+   "i": 19,
    "p": 3
   },
   {
    "c": "FR",
-   "i": 16,
+   "i": 17,
    "p": 4
   },
   {
    "c": "NL",
-   "i": 13,
+   "i": 14,
    "p": 5
   },
   {
    "c": "ES",
    "i": 13,
-   "p": 7
-  },
-  {
-   "c": "US",
-   "i": 12,
    "p": 6
   },
   {
+   "c": "US",
+   "i": 13,
+   "p": 7
+  },
+  {
    "c": "GB",
-   "i": 10,
+   "i": 11,
    "p": 8
   },
   {
    "c": "JP",
-   "i": 6,
+   "i": 7,
    "p": 9
   },
   {
@@ -62,12 +62,12 @@ export const FAN_LEAGUE: FanLeagueData = /*JSON*/{
   {
    "c": "CH",
    "i": 5,
-   "p": 12
+   "p": 11
   },
   {
    "c": "CN",
    "i": 4,
-   "p": 11
+   "p": 12
   }
  ]
 }/*END*/;
