@@ -195,7 +195,7 @@ export default function Home() {
           </div>
 
           <div className="lv-night order-1 lg:order-2 min-w-0">
-            <div className="flex gap-2.5 overflow-x-auto snap-x snap-mandatory -mx-4 px-4 pb-1 lg:mx-0 lg:px-0 lg:overflow-visible lg:grid lg:grid-cols-3 lg:gap-3.5 lg:items-start [scrollbar-width:none]">
+            <div className="flex gap-2.5 overflow-x-auto snap-x snap-mandatory -mx-4 px-4 pb-1 [mask-image:linear-gradient(to_right,#000_calc(100%_-_44px),transparent_100%)] lg:mx-0 lg:px-0 lg:overflow-visible lg:grid lg:grid-cols-3 lg:gap-3.5 lg:items-start lg:[mask-image:none] [scrollbar-width:none]">
               {COLUMNS.map((col, ci) => (
                 <div key={ci} className={`contents lg:flex lg:flex-col lg:gap-3.5 ${ci === 1 ? 'lg:pt-12' : ci === 2 ? 'lg:self-center' : ''}`}>
                   {col.map((i) => tile(i, i === 0))}
