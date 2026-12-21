@@ -165,7 +165,7 @@ export default function Home() {
       {/* HERO */}
       <section className="pt-20 lg:pt-28 pb-12 lg:pb-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-          <div className="@container order-2 lg:order-1 w-full">
+          <div className="@container order-1 lg:order-1 w-full">
             <p className="text-center lg:text-left text-pink-300 font-semibold mb-4">{p.kicker}</p>
             <h1
               className={`font-display font-extrabold tracking-tight leading-[1.05] text-center lg:text-left text-[clamp(2.25rem,8vw,3.25rem)] lg:[font-size:min(3.6rem,calc(100cqi/var(--h1-em)))] mb-5${cjk ? ' [word-break:keep-all]' : ''}`}
@@ -194,7 +194,7 @@ export default function Home() {
             <p className="mt-4 text-sm text-slate-400 text-center lg:text-left">{p.fine}</p>
           </div>
 
-          <div className="lv-night order-1 lg:order-2 min-w-0">
+          <div className="lv-night order-2 lg:order-2 min-w-0">
             <div className="flex gap-2.5 overflow-x-auto snap-x snap-mandatory -mx-4 px-4 pb-1 [mask-image:linear-gradient(to_right,#000_calc(100%_-_44px),transparent_100%)] lg:mx-0 lg:px-0 lg:overflow-visible lg:grid lg:grid-cols-3 lg:gap-3.5 lg:items-start lg:[mask-image:none] [scrollbar-width:none]">
               {COLUMNS.map((col, ci) => (
                 <div key={ci} className={`contents lg:flex lg:flex-col lg:gap-3.5 ${ci === 1 ? 'lg:pt-12' : ci === 2 ? 'lg:self-center' : ''}`}>
