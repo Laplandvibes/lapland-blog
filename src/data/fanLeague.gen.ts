@@ -4,8 +4,8 @@ import type { FanLeagueData } from './fanLeague';
 export const FAN_LEAGUE: FanLeagueData = /*JSON*/{
  "month": "2026-12",
  "from": "2026-12-01",
- "to": "2026-12-14",
- "updated": "2026-12-14",
+ "to": "2026-12-21",
+ "updated": "2026-12-21",
  "final": false,
  "sites": 30,
  "rows": [
@@ -16,57 +16,57 @@ export const FAN_LEAGUE: FanLeagueData = /*JSON*/{
   },
   {
    "c": "DE",
-   "i": 51,
+   "i": 52,
    "p": 2
   },
   {
    "c": "NL",
-   "i": 50,
-   "p": 4
-  },
-  {
-   "c": "US",
-   "i": 47,
+   "i": 51,
    "p": 3
   },
   {
-   "c": "GB",
-   "i": 26,
-   "p": 6
+   "c": "US",
+   "i": 39,
+   "p": 4
   },
   {
-   "c": "ES",
+   "c": "FR",
+   "i": 23,
+   "p": 7
+  },
+  {
+   "c": "GB",
    "i": 23,
    "p": 5
   },
   {
-   "c": "FR",
-   "i": 21,
+   "c": "IT",
+   "i": 18,
    "p": 8
   },
   {
-   "c": "IT",
-   "i": 21,
-   "p": 7
+   "c": "ES",
+   "i": 18,
+   "p": 6
   },
   {
    "c": "JP",
-   "i": 15,
+   "i": 14,
    "p": 9
   },
   {
    "c": "SE",
-   "i": 11,
-   "p": 12
+   "i": 9,
+   "p": 10
   },
   {
-   "c": "AT",
-   "i": 6
+   "c": "IE",
+   "i": 7
   },
   {
    "c": "CH",
    "i": 6,
-   "p": 10
+   "p": 12
   }
  ]
 }/*END*/;
