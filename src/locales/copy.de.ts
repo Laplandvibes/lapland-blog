@@ -560,7 +560,7 @@ const de: SectionCopy = {
     legalPost: ".",
     enterEmail: 'Bitte geben Sie Ihre E-Mail ein.',
     sending: 'Magic Link wird gesendet…',
-    submitCta: 'Weiter zum Foto hinzufügen',
+    submitCta: 'Weiter zum Foto-Upload',
     months: [
       'Januar’,’Februar’,’März’,’April’,’Mai’,’Juni',
       'Juli’,’August’,’September’,’Oktober’,’November’,’Dezember',

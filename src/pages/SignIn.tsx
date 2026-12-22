@@ -90,6 +90,9 @@ export default function SignIn() {
   const [travelYear, setTravelYear] = useState<number | null>(2026);
   const [noDates, setNoDates] = useState(false);
 
+  // Pitkä nappiteksti (fr, es, it, nl, sv, pt) katkesi puhelimella kahdelle riville: tiiviimpi nappi ilman nuolta alle 420 px.
+  const longCta = c.submitCta.length > 25;
+
   const MONTHS = c.months;
 
   // 🔴 23.10.2026: this used to upsert every sign-in email + travel month into `blog_leads`. The upsert
@@ -426,14 +429,14 @@ export default function SignIn() {
                 <button
                   type="submit"
                   disabled={sending}
-                  className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 bg-pink-cta text-white font-semibold rounded-full tracking-wide hover:bg-[#BE185D] hover:-translate-y-0.5 disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:translate-y-0 transition-all cursor-pointer text-base shadow-[0_8px_30px_-5px_rgba(236,72,153,0.5)]"
+                  className={`w-full inline-flex items-center justify-center gap-2 px-6 py-4 bg-pink-cta text-white font-semibold rounded-full tracking-wide${longCta ? ' max-[419px]:px-2 max-[419px]:tracking-normal' : ' max-[379px]:px-3'} hover:bg-[#BE185D] hover:-translate-y-0.5 disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:translate-y-0 transition-all cursor-pointer text-base shadow-[0_8px_30px_-5px_rgba(236,72,153,0.5)]`}
                 >
                   {sending ? (
                     c.sending
                   ) : (
                     <>
                       {c.submitCta}
-                      <ArrowRight size={18} />
+                      <ArrowRight size={18} className={longCta ? 'max-[419px]:hidden' : undefined} />
                     </>
                   )}
                 </button>
