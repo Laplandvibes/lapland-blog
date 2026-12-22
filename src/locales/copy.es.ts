@@ -531,7 +531,7 @@ const es: SectionCopy = {
     h1Pre: 'Añada su primera',
     h1Italic: 'foto.',
     lead:
-      'Inicie sesión con su correo o Google. Le llevamos directamente a subir la foto: elija una foto de su teléfono, el lugar, y su página de viaje estará lista. Añadir y compartir son gratis.',
+      'Inicie sesión con su correo o Google. Le llevamos directamente a subir la foto. Elija una foto de su teléfono, el lugar, y su página de viaje estará lista. Añadir y compartir son gratis.',
     benefit1Title: 'Marque su ruta en el mapa de Laponia',
     benefit1Body: 'Cabaña, restaurante, rincón de auroras: ponga los marcadores antes de volar.',
     benefit2Title: 'Escriba entradas desde el móvil',

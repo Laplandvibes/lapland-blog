@@ -533,7 +533,7 @@ const de: SectionCopy = {
     h1Pre: 'Fügen Sie Ihr erstes',
     h1Italic: 'Foto hinzu.',
     lead:
-      'Melden Sie sich mit E-Mail oder Google an. Danach geht es direkt zum Foto-Hochladen: Wählen Sie ein Foto von Ihrem Handy, den Ort, und Ihre Reise-Seite ist fertig. Hinzufügen und Teilen sind kostenlos.',
+      'Melden Sie sich mit E-Mail oder Google an. Danach geht es direkt zum Foto-Hochladen. Wählen Sie ein Foto von Ihrem Handy, den Ort, und Ihre Reise-Seite ist fertig. Hinzufügen und Teilen sind kostenlos.',
     benefit1Title: 'Markieren Sie Ihre Route auf der Lappland-Karte',
     benefit1Body: 'Hütte, Restaurant, Nordlicht-Spot: vor dem Flug setzen.',
     benefit2Title: 'Schreiben Sie Einträge vom Handy',

@@ -532,7 +532,7 @@ const fi: SectionCopy = {
     h1Pre: 'Lisää ensimmäinen',
     h1Italic: 'kuvasi.',
     lead:
-      'Kirjaudu sähköpostilla tai Googlella. Siirrymme suoraan kuvan lisäämiseen: valitse kuva puhelimestasi, valitse paikka, niin matkasivusi on valmis. Lisääminen ja jakaminen ovat ilmaisia.',
+      'Kirjaudu sähköpostilla tai Googlella. Siirrymme suoraan kuvan lisäämiseen. Valitse kuva puhelimestasi, valitse paikka, niin matkasivusi on valmis. Lisääminen ja jakaminen ovat ilmaisia.',
     benefit1Title: 'Merkitse reittisi Lapin kartalle',
     benefit1Body: 'Mökki, ravintola, revontulipaikka: pudota pinnit ennen lentoa.',
     benefit2Title: 'Kirjoita merkinnät puhelimella',

@@ -531,7 +531,7 @@ const sv: SectionCopy = {
     h1Pre: 'Lägg till ditt första',
     h1Italic: 'foto.',
     lead:
-      'Logga in med e-post eller Google. Vi tar dig direkt till bilduppladdningen: välj ett foto från telefonen, platsen, och din resesida är klar. Att lägga till och dela är gratis.',
+      'Logga in med e-post eller Google. Vi tar dig direkt till bilduppladdningen. Välj ett foto från telefonen, platsen, och din resesida är klar. Att lägga till och dela är gratis.',
     benefit1Title: 'Nåla fast din rutt på Lapplandskartan',
     benefit1Body: 'Stuga, restaurang, norrskensplats: sätt nålar innan du flyger.',
     benefit2Title: 'Skriv inlägg från telefonen',

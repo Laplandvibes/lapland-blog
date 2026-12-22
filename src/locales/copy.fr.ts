@@ -480,7 +480,7 @@ const fr: SectionCopy = {
     h1Pre: 'Ajoutez votre première',
     h1Italic: 'photo.',
     lead:
-      'Connectez-vous avec votre e-mail ou Google. Nous vous menons directement à l’ajout de la photo : choisissez une photo de votre téléphone, le lieu, et votre page voyage est prête. Ajouter et partager sont gratuits.',
+      'Connectez-vous avec votre e-mail ou Google. Nous vous menons directement à l’ajout de la photo. Choisissez une photo de votre téléphone, le lieu, et votre page voyage est prête. Ajouter et partager sont gratuits.',
     benefit1Title: 'Épinglez votre itinéraire sur la carte de Laponie',
     benefit1Body: 'Chalet, restaurant, spot à aurores : posez vos épingles avant de partir.',
     benefit2Title: 'Écrivez vos entrées depuis votre téléphone',

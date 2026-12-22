@@ -531,7 +531,7 @@ const ptBR: SectionCopy = {
     h1Pre: 'Adicione sua primeira',
     h1Italic: 'foto.',
     lead:
-      'Entre com seu e-mail ou Google. Levamos você direto para o envio da foto: escolha uma foto do celular, o lugar, e sua página de viagem fica pronta. Adicionar e compartilhar são gratuitos.',
+      'Entre com seu e-mail ou Google. Levamos você direto para o envio da foto. Escolha uma foto do celular, o lugar, e sua página de viagem fica pronta. Adicionar e compartilhar são gratuitos.',
     benefit1Title: 'Marque sua rota no mapa da Lapônia',
     benefit1Body: 'Cabana, restaurante, ponto de aurora: coloque os marcadores antes de voar.',
     benefit2Title: 'Escreva entradas pelo celular',

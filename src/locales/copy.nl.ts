@@ -480,7 +480,7 @@ const nl: SectionCopy = {
     h1Pre: 'Voeg uw eerste',
     h1Italic: 'foto toe.',
     lead:
-      'Meld u aan met e-mail of Google. We brengen u direct naar het uploaden van de foto: kies een foto van uw telefoon, de plaats, en uw reispagina staat klaar. Toevoegen en delen zijn gratis.',
+      'Meld u aan met e-mail of Google. We brengen u direct naar het uploaden van de foto. Kies een foto van uw telefoon, de plaats, en uw reispagina staat klaar. Toevoegen en delen zijn gratis.',
     benefit1Title: 'Prik uw route vast op de Lapland-kaart',
     benefit1Body: 'Hut, restaurant, noorderlichtplek: zet de spelden voordat u vliegt.',
     benefit2Title: 'Schrijf notities vanaf uw telefoon',

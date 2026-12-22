@@ -531,7 +531,7 @@ const en: SectionCopy = {
     h1Pre: 'Add your first',
     h1Italic: 'photo.',
     lead:
-      'Sign in with email or Google. We take you straight to the photo upload: pick a photo from your phone, choose the place, and your trip page is ready. Adding and sharing are free.',
+      'Sign in with email or Google. We take you straight to the photo upload. Pick a photo from your phone, choose the place, and your trip page is ready. Adding and sharing are free.',
     benefit1Title: 'Pin your route on the Lapland map',
     benefit1Body: 'Cabin, restaurant, aurora spot: drop pins before you fly.',
     benefit2Title: 'Write entries from your phone',
