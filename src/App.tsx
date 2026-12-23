@@ -2,7 +2,8 @@ import { lazy, Suspense, useEffect, useReducer, type ReactNode } from 'react';
 import { COPY, loadCopy } from './locales/copy';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import ScrollToTop from './components/ScrollToTop';
-import CookieBanner from './shared/CookieBanner';
+import Evastelippu from './shared/evasteet/Evastelippu';
+import { EVASTEET } from './evasteasetukset';
 import NewsletterPopup from './components/NewsletterPopup';
 import { AppPromoNudge } from './components/AppPromo';
 import LocaleAutoRedirect from './i18n/LocaleAutoRedirect';
@@ -74,11 +75,6 @@ function LocaleSync() {
     document.documentElement.lang = lang;
   }, [lang]);
   return null;
-}
-
-function LocalisedCookieBanner() {
-  const lang = useLang();
-  return <CookieBanner consentKey="laplandblog_cookie_consent" lang={lang} />;
 }
 
 /**
@@ -425,7 +421,7 @@ export default function App() {
       </Suspense>
       </div>
       </CopyGate>
-      <LocalisedCookieBanner />
+      <Evastelippu asetukset={EVASTEET} />
       <NewsletterPopup />
       {/* App promo: engagement-triggered, never on arrival. */}
       <AppPromoNudge />

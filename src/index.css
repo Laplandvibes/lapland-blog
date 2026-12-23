@@ -1472,3 +1472,11 @@ body { background-color: #F4F7FB; }
   --color-amber-300: #92400E;
   --color-violet-300: #6D28D9;
 }
+
+/* Evästelipun fontti (src/shared/evasteet). Haetaan vasta, kun lippu tulee näkyviin. */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('/kirje/schibsted-grotesk-latin.woff2') format('woff2');
+}
