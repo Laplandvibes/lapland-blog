@@ -14,10 +14,8 @@ import EcosystemMenu from '../shared/EcosystemMenu';
 import LanguageSwitcher from '../i18n/LanguageSwitcher';
 import type { CSSProperties } from 'react';
 
-import { LV_SANAMERKKI_PIENI } from './lvSanamerkki';
-// Sanamerkin leveys 1 px:n fontilla (Bebas Neue + tracking-wide). Puhelin- ja tablettinavissa koko lasketaan
-// tästä ja vapaasta tilasta (index.css LV-NAV-SANAMERKKI): 24 px (tabletilla 30 px), pienempi vain kun ei mahdu.
-const WM_STYLE = { '--lv-wm-k': 5.19, '--lv-wm-max-md': '30px' } as CSSProperties;
+// Uusi logo (Vesa 20.12.2026): kuva public/brand, virallinen kopio kansiosta Shared/brandi. Leveys / korkeus; koko ja keskilinja: index.css LV-LOGO.
+const WM_STYLE = { '--lv-wm-s': 8.168 } as CSSProperties;
 
 
 /**
@@ -100,10 +98,6 @@ export default function Nav() {
           : 'bg-night border-b border-white/10'
       }`;
 
-  const logoWordColor = isEditorial ? 'text-[var(--color-ink)]' : 'text-snow';
-  const logoAccentColor = isEditorial
-    ? 'text-[var(--color-accent)]'
-    : 'text-pink';
   const linkBase = isEditorial
     ? 'text-[var(--color-ink-soft)] hover:text-[var(--color-accent)]'
     : 'text-slate-300 hover:text-pink';
@@ -168,13 +162,8 @@ export default function Nav() {
               }}
             >
               <span translate="no" className="notranslate lv-wm font-logo tracking-wide text-2xl md:text-3xl uppercase leading-none flex items-baseline" data-lv-sanamerkki="" style={WM_STYLE}>
-                {/* VIRALLINEN sanamerkki (Vesa 14.11.2026; yläpalkki 15.11.2026 "sama leveys kuin nyt"): piirros ./lvSanamerkki.ts,
-                    leveys = entisen tekstin leveys, osat perivät entiset värinsä (currentColor). Teksti ruudunlukijalle ja hakukoneelle. */}
-                <svg viewBox={LV_SANAMERKKI_PIENI.viewBox} aria-hidden="true" focusable="false" style={{ width: `${LV_SANAMERKKI_PIENI.leveysEm}em`, height: 'auto', display: 'inline-block', verticalAlign: 'middle', overflow: 'visible' }}>
-                  <path className={`${logoAccentColor} transition-colors`} fill="currentColor" fillRule="evenodd" d={LV_SANAMERKKI_PIENI.d[0]} />
-                  <path className={`${logoWordColor} transition-colors`} fill="currentColor" fillRule="evenodd" d={LV_SANAMERKKI_PIENI.d[1]} />
-                  <path className={`${logoAccentColor} transition-colors`} fill="currentColor" fillRule="evenodd" d={LV_SANAMERKKI_PIENI.d[2]} />
-                </svg>
+                {/* Virallinen logo kuvana, aina yhdellä rivillä (Vesa 20.12.2026). Teksti ruudunlukijalle ja hakukoneelle. */}
+                <img src="/brand/lapland-blog-tummalle.svg" alt="" width={1162} height={142} className="lv-merkki" draggable={false} />
                 <span className="sr-only">#LAPLAND.BLOG</span>
               </span>
             </Link>
