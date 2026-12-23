@@ -10,6 +10,7 @@ import { POPUP_COPY } from './newsletterPopupSite';
 import { trackNewsletterSignup } from '../lib/analytics';
 import { useLang } from '../i18n/useLang'
 import { useLocation } from 'react-router-dom';
+import { isWriterPage } from '../lib/writerPages';
 
 // 🔴 Values + why they carry fallbacks: ../lib/supabaseConfig. Env-only reads
 // here made the shared popup post to "undefined/functions/v1/..." on sibling
@@ -22,6 +23,8 @@ export default function NewsletterPopup() {
   // /fan-league has its own sign-up (the fan club) a scroll away; a second form on top of it
   // would ask the same reader twice for the same list.
   if (/\/fan-league\/?$/.test(pathname)) return null;
+  // Writing a post takes longer than the popup waits, so it would open on top of a half-written post.
+  if (isWriterPage(pathname)) return null;
   // NOTE: do NOT pass `headline`/`description` here. The shared popup ships
   // fully-localized #LaplandVibes copy (LOCALE_HEADLINES/LOCALE_DICTS) for all
   // 11 languages; passing an override would force it to English on /fi /cn etc.

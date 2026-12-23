@@ -3,7 +3,9 @@
  * kopio, jota ei muokata täällä (gate:apppromo-kopiot vertaa tavuilleen; muutos kanoniseen ja `node scripts/rollout_apppromo.mjs`).
  * Sivustokohtainen valinta kuuluu tähän tiedostoon. Aihe on kirjattu lv-opsin scripts/sivustot.json:iin (appiAihe).
  */
+import { useLocation } from 'react-router-dom';
 import { AppPromoHero as Hero, AppPromoNudge as Nudge } from '../shared/appPromo/AppPromo';
+import { isWriterPage } from '../lib/writerPages';
 
 const FOCUS = 'general';
 
@@ -12,6 +14,8 @@ export function AppPromoHero() {
 }
 
 export function AppPromoNudge() {
+  const { pathname } = useLocation();
+  if (isWriterPage(pathname)) return null;
   return <Nudge focus={FOCUS} />;
 }
 
