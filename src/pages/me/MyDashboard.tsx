@@ -8,7 +8,7 @@ import { Pencil, Trash2, ExternalLink, Settings, LogOut, Loader2, Thermometer, M
 import Nav from '../../components/Nav';
 import Footer from '../../components/Footer';
 import { useAuth, ensureProfile } from '../../hooks/useAuth';
-import { useMyPosts } from '../../hooks/useMyPosts';
+import { useMyPosts, myPostState, type MyPostState } from '../../hooks/useMyPosts';
 import { deletePost } from '../../hooks/useAdminPosts';
 import { supabase } from '../../lib/supabase';
 import { cardUrl } from '../../lib/uploadImage';
@@ -21,6 +21,14 @@ interface ProfileSummary {
   handle: string;
   display_name: string;
 }
+
+const BADGE: Record<MyPostState, string> = {
+  published: 'bg-night/85 text-snow',
+  draft: 'bg-amber-300 text-[#0F172A]',
+  pending: 'bg-[#002F6C] text-white',
+  rejected: 'bg-[#475569] text-white',
+  hidden: 'bg-red-600 text-white',
+};
 
 export default function MyDashboard() {
   const lang = useLang();
@@ -190,20 +198,19 @@ export default function MyDashboard() {
           ) : posts.length === 0 ? null : (
             <section className="mt-12" aria-labelledby="omat-h">
             <h2 id="omat-h" className="font-display font-extrabold text-2xl sm:text-3xl tracking-tight mb-5 text-center lg:text-left">{t.myPostsH2}</h2>
-            <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {posts.map((p) => (
-                <li key={p.id} className="rounded-2xl overflow-hidden border border-slate-700 bg-night-light/60 flex flex-col">
+            {/* Subgrid: photo, text and buttons share their rows across the cards, so Edit sits at the same height in every
+                card even when one title or one row of buttons is longer. The space between cards is their own margin,
+                because a row gap would also open up inside the cards. */}
+            <ul className="grid gap-x-4 sm:grid-cols-2 lg:grid-cols-3">
+              {posts.map((p) => {
+                const state = myPostState(p);
+                return (
+                <li key={p.id} className="mb-4 row-span-3 grid grid-rows-subgrid rounded-2xl overflow-hidden border border-slate-700 bg-night-light/60">
                   <div className="relative aspect-[4/3] bg-night-light">
                     {p.hero_image && <img src={cardUrl(p.hero_image)} alt="" loading="lazy" className="absolute inset-0 w-full h-full object-cover" />}
-                    <span
-                      className={`absolute left-3 top-3 rounded-full px-3 py-1 text-xs font-semibold ${
-                        p.moderation_hidden ? 'bg-red-600 text-white' : p.status === 'published' ? 'bg-night/85 text-snow' : 'bg-amber-300 text-[#0F172A]'
-                      }`}
-                    >
-                      {p.moderation_hidden ? t.hidden : p.status === 'published' ? t.published : t.draft}
-                    </span>
+                    <span className={`absolute left-3 top-3 rounded-full px-3 py-1 text-xs font-semibold ${BADGE[state]}`}>{t[state]}</span>
                   </div>
-                  <div className="p-4 flex-1 flex flex-col gap-2">
+                  <div className="px-4 pt-4 flex flex-col gap-2">
                     <p className="font-display font-bold text-lg leading-snug">{p.title || t.untitled}</p>
                     {(p.location || p.weather_note) && (
                       <p className="text-sm text-slate-300 flex flex-wrap gap-x-4 gap-y-1">
@@ -219,26 +226,27 @@ export default function MyDashboard() {
                         )}
                       </p>
                     )}
-                    <div className="mt-auto pt-2 flex flex-wrap gap-2">
-                      <Link to={to(`/me/${p.id}`)} className="h-10 px-4 rounded-full border border-slate-600 inline-flex items-center gap-1.5 text-sm font-semibold hover:border-snow">
-                        <Pencil size={14} /> {t.edit}
+                  </div>
+                  <div className="px-4 pt-4 pb-4 flex flex-wrap content-start gap-x-1.5 gap-y-2">
+                    <Link to={to(`/me/${p.id}`)} className="h-10 px-3 rounded-full border border-slate-600 inline-flex items-center gap-1 text-sm font-semibold hover:border-snow">
+                      <Pencil size={14} /> {t.edit}
+                    </Link>
+                    {state === 'published' && (
+                      <Link to={to(`/post/${p.slug}`)} className="h-10 px-3 rounded-full border border-slate-600 inline-flex items-center gap-1 text-sm font-semibold hover:border-snow">
+                        <ExternalLink size={14} /> {t.view}
                       </Link>
-                      {p.status === 'published' && !p.moderation_hidden && (
-                        <Link to={to(`/post/${p.slug}`)} className="h-10 px-4 rounded-full border border-slate-600 inline-flex items-center gap-1.5 text-sm font-semibold hover:border-snow">
-                          <ExternalLink size={14} /> {t.view}
-                        </Link>
-                      )}
-                      <button
-                        type="button"
-                        onClick={() => void remove(p.id)}
-                        className="h-10 px-4 rounded-full border border-slate-600 inline-flex items-center gap-1.5 text-sm font-semibold hover:border-red-300 hover:text-red-200"
-                      >
-                        <Trash2 size={14} /> {t.delete}
-                      </button>
-                    </div>
+                    )}
+                    <button
+                      type="button"
+                      onClick={() => void remove(p.id)}
+                      className="h-10 px-3 rounded-full border border-slate-600 inline-flex items-center gap-1 text-sm font-semibold hover:border-red-300 hover:text-red-200"
+                    >
+                      <Trash2 size={14} /> {t.delete}
+                    </button>
                   </div>
                 </li>
-              ))}
+                );
+              })}
             </ul>
             </section>
           )}

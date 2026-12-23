@@ -70,7 +70,9 @@ export function usePost(slug: string | undefined, opts: UsePostOptions = {}): Us
             .from('blog_posts')
             .select('*')
             .eq('slug', slug as string)
-            .eq('status', 'published');
+            .eq('status', 'published')
+            // RLS lets writers read their own hidden rows: without this a waiting post looks published to them.
+            .eq('moderation_hidden', false);
           if (cancelled) return;
           if (err) {
             lastErr = err.message || 'blog_posts query failed';
@@ -134,6 +136,7 @@ export function useRelated(
         .from('blog_posts')
         .select(POST_LIST_COLUMNS)
         .eq('status', 'published')
+        .eq('moderation_hidden', false)
         .eq('category_slug', category as string)
         .neq('slug', slug as string)
         .order('published_at', { ascending: false });

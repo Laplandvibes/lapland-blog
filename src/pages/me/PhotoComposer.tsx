@@ -11,10 +11,11 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { ArrowLeft, Camera, ImagePlus, Loader2, Star, Trash2, Thermometer, MapPin, CalendarDays, Share2, Download, Link2, Check, Plus } from 'lucide-react';
+import { ArrowLeft, Camera, ImagePlus, Loader2, Star, Trash2, Thermometer, MapPin, CalendarDays, Share2, Download, Link2, Check, Clock, Plus } from 'lucide-react';
 import Nav from '../../components/Nav';
 import Footer from '../../components/Footer';
 import { useAuth, ensureProfile } from '../../hooks/useAuth';
+import { myPostState, type MyPostListItem, type MyPostState } from '../../hooks/useMyPosts';
 import { supabase } from '../../lib/supabase';
 import { useLang, useLocalePath } from '../../i18n/useLang';
 import { ME_COPY, fill, intlLocale } from '../../locales/me';
@@ -103,7 +104,7 @@ export default function PhotoComposer({ embedded = false, onSaved }: { embedded?
   const [showTemp, setShowTemp] = useState(true);
   const [busy, setBusy] = useState<null | 'upload' | 'save'>(null);
   const [error, setError] = useState<string | null>(null);
-  const [done, setDone] = useState<null | { slug: string; status: 'draft' | 'published'; handle: string | null; cover: string }>(null);
+  const [done, setDone] = useState<null | { slug: string; state: MyPostState; handle: string | null; cover: string }>(null);
   const [loadedRow, setLoadedRow] = useState(false);
 
   // Where and when the shot was taken, as read from the first photo.
@@ -117,6 +118,21 @@ export default function PhotoComposer({ embedded = false, onSaved }: { embedded?
     startTracked.current = true;
     track('photo_start', funnel);
   };
+
+  // ── The first post of a new writer is read before it goes live ───────────
+  // false = this writer has no approved post yet, so the note by the publish button is true for them.
+  // An error (function missing before the migration has run) leaves it null and shows no note.
+  const [approved, setApproved] = useState<boolean | null>(null);
+  useEffect(() => {
+    if (!user) return;
+    let cancelled = false;
+    void supabase.rpc('blog_writer_approved').then(({ data, error: e }) => {
+      if (!cancelled) setApproved(!e && typeof data === 'boolean' ? data : null);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [user]);
 
   // ── Edit mode: load the writer's own post ────────────────────────────────
   useEffect(() => {
@@ -325,45 +341,49 @@ export default function PhotoComposer({ embedded = false, onSaved }: { embedded?
       lang,
     };
 
-    let slug = '';
-    let failed = false;
+    // The saved row comes back because the database, not this page, decides whether the post goes live or waits
+    // to be read. '*' and not a column list: naming review_state would fail until the migration has run.
+    let saved: MyPostListItem | null = null;
     if (isEdit) {
-      const { data, error: e } = await supabase
+      const { data } = await supabase
         .from('blog_posts')
         .update({ ...row, published_at: status === 'published' ? new Date().toISOString() : null })
         .eq('id', id as string)
-        .select('slug')
+        .select('*')
         .single();
-      failed = Boolean(e);
-      slug = (data?.slug as string) ?? '';
+      saved = data as MyPostListItem | null;
     } else {
       const { data: prof } = await supabase
         .from('blog_profiles')
         .select('handle, display_name, avatar_url')
         .eq('id', user.id)
         .maybeSingle();
-      slug = `${slugify(title) || slugify(where) || 'lapland'}-${shortId()}`;
-      const { error: e } = await supabase.from('blog_posts').insert({
-        ...row,
-        slug,
-        author_id: user.id,
-        author_snapshot: {
-          handle: prof?.handle ?? handle ?? '',
-          display_name: prof?.display_name ?? handle ?? '',
-          avatar_url: prof?.avatar_url ?? null,
-        },
-        published_at: status === 'published' ? new Date().toISOString() : null,
-      });
-      failed = Boolean(e);
+      const { data } = await supabase
+        .from('blog_posts')
+        .insert({
+          ...row,
+          slug: `${slugify(title) || slugify(where) || 'lapland'}-${shortId()}`,
+          author_id: user.id,
+          author_snapshot: {
+            handle: prof?.handle ?? handle ?? '',
+            display_name: prof?.display_name ?? handle ?? '',
+            avatar_url: prof?.avatar_url ?? null,
+          },
+          published_at: status === 'published' ? new Date().toISOString() : null,
+        })
+        .select('*')
+        .single();
+      saved = data as MyPostListItem | null;
     }
     setBusy(null);
-    if (failed) {
+    if (!saved) {
       setError(t.errSave);
       track('photo_error', { ...funnel, step: 'save' });
       return;
     }
-    track('photo_success', { ...funnel, status, photos: urls.length, temp: Boolean(row.weather_note) });
-    setDone({ slug, status, handle, cover: urls[0] });
+    const state = myPostState(saved);
+    track('photo_success', { ...funnel, status, photos: urls.length, temp: Boolean(row.weather_note), waits: state === 'pending' });
+    setDone({ slug: saved.slug, state, handle, cover: urls[0] });
     onSaved?.();
     if (embedded) document.getElementById('uusi-julkaisu')?.scrollIntoView({ block: 'start' });
     else window.scrollTo({ top: 0 });
@@ -604,6 +624,7 @@ export default function PhotoComposer({ embedded = false, onSaved }: { embedded?
                   {t.saveDraft}
                 </button>
               </div>
+              {approved === false && <p className="-mt-1 text-[15px] text-slate-300 text-balance">{t.firstPostNote}</p>}
             </form>
           )}
         </div>
@@ -643,7 +664,7 @@ function DoneView({
 }: {
   embedded?: boolean;
   lang: ReturnType<typeof useLang>;
-  done: { slug: string; status: 'draft' | 'published'; handle: string | null; cover: string };
+  done: { slug: string; state: MyPostState; handle: string | null; cover: string };
   place: string;
   dateLabel: string;
   temp?: string;
@@ -651,6 +672,11 @@ function DoneView({
 }) {
   const t = ME_COPY[lang].composer;
   const to = useLocalePath();
+  const live = done.state === 'published';
+  // Waiting to be read: say that first, and offer no link to a page that readers cannot open yet. The story card
+  // stays as a download, because the home page FAQ promises it to everyone who publishes a photo.
+  const pending = done.state === 'pending';
+  const stateLabel = live ? t.doneTitle : done.state === 'draft' ? t.doneDraftTitle : ME_COPY[lang].dashboard[done.state];
   const [card, setCard] = useState<{ blob: Blob; url: string } | null>(null);
   const [copied, setCopied] = useState(false);
   const postPath = to(`/post/${done.slug}`);
@@ -686,7 +712,7 @@ function DoneView({
 
   const body = (
         <div className="max-w-4xl mx-auto grid gap-10 lg:grid-cols-[320px_1fr] lg:items-center">
-          <div className="mx-auto w-full max-w-[300px]">
+          <div className={`mx-auto w-full max-w-[300px] ${pending ? 'max-lg:order-last' : ''}`}>
             <div className="aspect-[9/16] rounded-[28px] overflow-hidden border-[8px] border-night-light bg-night-light shadow-2xl">
               {card ? (
                 <img src={card.url} alt="" className="w-full h-full object-cover" />
@@ -697,16 +723,19 @@ function DoneView({
               )}
             </div>
           </div>
-          <div className="text-center lg:text-left">
+          {/* The waiting text is several lines long, so it and its heading share the left edge on phones too. */}
+          <div className={pending ? 'text-left' : 'text-center lg:text-left'}>
             <p className="inline-flex items-center gap-2 text-pink-300 font-semibold">
-              <Check size={18} /> {done.status === 'published' ? t.doneTitle : t.doneDraftTitle}
+              {pending ? <Clock size={18} /> : <Check size={18} />} {stateLabel}
             </p>
-            <h1 className="font-display font-extrabold text-3xl sm:text-4xl tracking-tight mt-3 mb-4">
-              {[place, temp].filter(Boolean).join(', ') || t.doneTitle}
+            <h1 className="font-display font-extrabold text-3xl sm:text-4xl tracking-tight mt-3 mb-4 text-balance">
+              {pending ? t.pendingTitle : [place, temp].filter(Boolean).join(', ') || t.doneTitle}
             </h1>
-            <p className="text-slate-300 text-lg leading-relaxed mb-8 text-left max-w-xl mx-auto lg:mx-0">{t.doneLead}</p>
+            <p className={`text-slate-300 text-lg leading-relaxed mb-8 text-left max-w-xl mx-auto lg:mx-0 ${pending ? 'text-pretty' : ''}`}>
+              {pending ? t.pendingLead : t.doneLead}
+            </p>
             <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3 justify-center lg:justify-start">
-              {canShareFile ? (
+              {canShareFile && !pending ? (
                 <button
                   type="button"
                   onClick={() => {
@@ -722,12 +751,14 @@ function DoneView({
                   href={card?.url}
                   download="lapland-blog.jpg"
                   onClick={() => track('photo_share', { method: 'download', lang })}
-                  className={`h-14 px-7 rounded-full bg-pink-cta text-white font-bold inline-flex items-center justify-center gap-2 ${card ? '' : 'pointer-events-none opacity-60'}`}
+                  className={`h-14 px-7 rounded-full inline-flex items-center justify-center gap-2 ${
+                    pending ? 'border border-slate-500 font-semibold hover:border-snow' : 'bg-pink-cta text-white font-bold'
+                  } ${card ? '' : 'pointer-events-none opacity-60'}`}
                 >
                   <Download size={18} /> {t.downloadStory}
                 </a>
               )}
-              {done.status === 'published' && (
+              {live && (
                 <button
                   type="button"
                   onClick={() => {
@@ -740,8 +771,8 @@ function DoneView({
                 </button>
               )}
             </div>
-            <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3 justify-center lg:justify-start text-sm font-semibold">
-              {done.status === 'published' && (
+            <div className={`mt-6 flex flex-wrap gap-x-6 gap-y-3 lg:justify-start text-sm font-semibold ${pending ? '' : 'justify-center'}`}>
+              {live && (
                 <Link to={postPath} className="lv-tap text-pink-300 hover:text-snow">
                   {t.viewPost}
                 </Link>

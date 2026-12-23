@@ -13,6 +13,17 @@ export interface MyPostListItem extends AdminPostListItem {
   location: string | null;
   weather_note: string | null;
   moderation_hidden: boolean;
+  /** Missing until the migration 20261223_blog_first_post_review.sql has run; then every post is approved. */
+  review_state?: 'approved' | 'pending' | 'rejected';
+}
+
+export type MyPostState = 'draft' | 'pending' | 'rejected' | 'hidden' | 'published';
+
+/** What the writer should be told about the post. `hidden` = three readers reported it. */
+export function myPostState(p: Pick<MyPostListItem, 'status' | 'moderation_hidden' | 'review_state'>): MyPostState {
+  if (p.status !== 'published') return 'draft';
+  if (p.review_state === 'pending' || p.review_state === 'rejected') return p.review_state;
+  return p.moderation_hidden ? 'hidden' : 'published';
 }
 
 interface UseMyPostsResult {
@@ -41,9 +52,8 @@ export function useMyPosts(userId: string | undefined): UseMyPostsResult {
     setError(null);
     const { data, error: err } = await supabase
       .from('blog_posts')
-      .select(
-        'id, slug, title, category_slug, status, published_at, updated_at, featured, read_time_minutes, hero_image, location, weather_note, moderation_hidden'
-      )
+      // '*' and not a column list: naming review_state would fail until the migration has run.
+      .select('*')
       .eq('author_id', userId)
       .order('updated_at', { ascending: false });
 

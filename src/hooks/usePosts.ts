@@ -41,6 +41,8 @@ export function usePosts(options: UsePostsOptions = {}): UsePostsResult {
         .from('blog_posts')
         .select(POST_LIST_COLUMNS)
         .eq('status', 'published')
+        // RLS lets writers read their own hidden rows: without this a waiting post looks published to them.
+        .eq('moderation_hidden', false)
         .order('published_at', { ascending: false });
 
       if (category) query = query.eq('category_slug', category);

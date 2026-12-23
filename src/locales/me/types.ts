@@ -37,6 +37,8 @@ export interface MeCopy {
     publish: string;
     saveDraft: string;
     update: string;
+    /** By the publish button, shown until one of the writer's posts has been read and approved. */
+    firstPostNote: string;
     saving: string;
     uploading: string;
     errNoPhoto: string;
@@ -47,6 +49,9 @@ export interface MeCopy {
     doneTitle: string;
     doneDraftTitle: string;
     doneLead: string;
+    /** After publishing, when the post waits to be read (blog_posts.review_state = 'pending'). */
+    pendingTitle: string;
+    pendingLead: string;
     storyMaking: string;
     shareStory: string;
     downloadStory: string;
@@ -77,6 +82,11 @@ export interface MeCopy {
     loadError: string;
     draft: string;
     published: string;
+    /** Waits to be read before it goes live. */
+    pending: string;
+    /** Read and not published. */
+    rejected: string;
+    /** Hidden after three reader reports. */
     hidden: string;
     untitled: string;
     edit: string;

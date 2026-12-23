@@ -61,6 +61,11 @@ export interface BlogPostRow {
   status: 'draft' | 'published';
   published_at: string | null;
   featured: boolean;
+  // Hidden from readers: waiting to be read, rejected, or reported by three readers.
+  moderation_hidden?: boolean;
+  // First post of a new writer is read before it goes live (migration 20261223_blog_first_post_review.sql).
+  // Missing = the migration has not run yet = 'approved'.
+  review_state?: 'approved' | 'pending' | 'rejected';
   // i18n: a post exists once per language. `translation_of` points at the
   // original (EN) row; it is null on the original itself.
   lang: string | null;

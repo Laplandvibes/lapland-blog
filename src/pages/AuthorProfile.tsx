@@ -81,6 +81,7 @@ export default function AuthorProfile() {
         .from('blog_posts')
         .select('*')
         .eq('status', 'published')
+        .eq('moderation_hidden', false)
         .eq('author_id', p.id)
         .order('published_at', { ascending: false });
 

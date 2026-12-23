@@ -1,7 +1,7 @@
 import { useParams, Link, Navigate } from 'react-router-dom';
 import { useEffect, useMemo, useState } from 'react';
 import { Clock, Calendar, MapPin, Thermometer } from 'lucide-react';
-import ReactMarkdown from 'react-markdown';
+import ReactMarkdown, { type Components } from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import Nav from '../components/Nav';
 import Footer from '../components/Footer';
@@ -37,9 +37,27 @@ import { formatPostDate } from '../lib/dates';
 import { postTextLang } from '../lib/postLang';
 import { cardUrl } from '../lib/uploadImage';
 
-/** List items may carry inline markdown (**bold**, links); render it without a wrapping <p>. */
-function InlineMd({ text }: { text: string }) {
-  return <ReactMarkdown remarkPlugins={[remarkGfm]} components={{ p: ({ children }) => <>{children}</> }}>{text}</ReactMarkdown>;
+/**
+ * Links that a reader wrote into their own post (author_id set) carry no search value and say who wrote them
+ * (Google: rel="ugc"). Editorial links stay as they are. A `paragraph` block is plain text, so an address typed
+ * there is never a link; markdown blocks come from the app and from posts written before the photo editor.
+ */
+const UGC_LINKS: Components = {
+  a: ({ href, title, children }) => (
+    <a href={href} title={title} rel="nofollow ugc noopener">
+      {children}
+    </a>
+  ),
+};
+
+function Md({ text, ugc, inline = false }: { text: string; ugc?: boolean; inline?: boolean }) {
+  // Inline: list items may carry **bold** and links; render them without a wrapping <p>.
+  const components: Components = { ...(ugc ? UGC_LINKS : {}), ...(inline ? { p: ({ children }) => <>{children}</> } : {}) };
+  return (
+    <ReactMarkdown remarkPlugins={[remarkGfm]} components={components}>
+      {text}
+    </ReactMarkdown>
+  );
 }
 
 /**
@@ -56,7 +74,7 @@ function splitFact(s: string): [string, string] | null {
  * Tietokortti (16.11.2026). Vesa: "täällä nämä blogi tekstit puuttuu alun hyvä rakenne tehtiin muihin blogeihin".
  * Sama malli kuin verkoston uutispohjan facts-kortti (11.11.2026): nimi värillä omalla rivillään, tieto sen alla.
  */
-function Facts({ title, items }: { title?: string; items: string[] }) {
+function Facts({ title, items, ugc }: { title?: string; items: string[]; ugc?: boolean }) {
   if (items.length === 0) return null;
   return (
     <aside className="post-facts not-prose">
@@ -68,7 +86,7 @@ function Facts({ title, items }: { title?: string; items: string[] }) {
             <div key={i} className="post-fact">
               {kv && <dt>{kv[0]}</dt>}
               <dd>
-                <InlineMd text={kv ? kv[1] : it} />
+                <Md inline text={kv ? kv[1] : it} ugc={ugc} />
               </dd>
             </div>
           );
@@ -83,7 +101,7 @@ function Facts({ title, items }: { title?: string; items: string[] }) {
  * interaktiivisia, mutta mikä näiden funktiot on"). Funktio: lukija käy pakkaus- tai tehtävälistan läpi
  * puhelimella ennen lähtöä. Rastit tallentuvat tälle laitteelle (localStorage, juttu + lista), eivät minnekään muualle.
  */
-function CheckList({ items, storageKey, copy }: { items: string[]; storageKey: string; copy: { hint: string; progress: string; reset: string } }) {
+function CheckList({ items, storageKey, copy, ugc }: { items: string[]; storageKey: string; copy: { hint: string; progress: string; reset: string }; ugc?: boolean }) {
   const [done, setDone] = useState<boolean[]>(() => items.map(() => false));
   useEffect(() => {
     try {
@@ -115,7 +133,7 @@ function CheckList({ items, storageKey, copy }: { items: string[]; storageKey: s
               <input type="checkbox" checked={done[i]} onChange={() => toggle(i)} className="check-input" />
               <span aria-hidden="true" className="check-box" />
               <span className="check-text">
-                <InlineMd text={item} />
+                <Md inline text={item} ugc={ugc} />
               </span>
             </label>
           </li>
@@ -150,16 +168,19 @@ function Block({
   sourcesLabel,
   slug,
   checkCopy,
+  ugc,
 }: {
   block: PostBlock;
   index: number;
   sourcesLabel: string;
   slug: string;
   checkCopy: { hint: string; progress: string; reset: string };
+  /** The post is a reader's own. */
+  ugc?: boolean;
 }) {
   switch (block.type) {
     case 'facts':
-      return <Facts title={block.title} items={block.items} />;
+      return <Facts title={block.title} items={block.items} ugc={ugc} />;
     case 'paragraph':
       return <p>{block.text}</p>;
     case 'heading': {
@@ -173,13 +194,13 @@ function Block({
       return <hr />;
     case 'list':
       if (block.check) {
-        return <CheckList items={block.items} storageKey={`lvb-check:${slug}:${index}`} copy={checkCopy} />;
+        return <CheckList items={block.items} storageKey={`lvb-check:${slug}:${index}`} copy={checkCopy} ugc={ugc} />;
       }
       if (block.ordered) {
         return (
           <ol>
             {block.items.map((item, i) => (
-              <li key={i}><InlineMd text={item} /></li>
+              <li key={i}><Md inline text={item} ugc={ugc} /></li>
             ))}
           </ol>
         );
@@ -187,7 +208,7 @@ function Block({
       return (
         <ul>
           {block.items.map((item, i) => (
-            <li key={i}><InlineMd text={item} /></li>
+            <li key={i}><Md inline text={item} ugc={ugc} /></li>
           ))}
         </ul>
       );
@@ -215,14 +236,14 @@ function Block({
           {/* Lähderivi on virkkeitä ⇒ leipätekstiä, 16 px eikä 14 (§33, Vesa 20.9.2026): lähde ei saa
               olla jutun vaikein rivi lukea. SOURCES-otsake yllä on silmäotsikko ja saa olla pieni. */}
           <div className="text-base leading-relaxed text-[var(--color-ink-soft)]">
-            <ReactMarkdown remarkPlugins={[remarkGfm]}>{block.text}</ReactMarkdown>
+            <Md text={block.text} ugc={ugc} />
           </div>
         </aside>
       );
     case 'markdown':
       return (
         <div className="markdown-block">
-          <ReactMarkdown remarkPlugins={[remarkGfm]}>{block.text}</ReactMarkdown>
+          <Md text={block.text} ugc={ugc} />
         </div>
       );
     default:
@@ -502,7 +523,7 @@ export default function Post() {
             <div id="post-body" lang={textLang} className="mt-7">
               <div className="prose-editorial">
                 {post.content.slice(0, adIndex).map((block, i) => (
-                  <Block key={i} block={block} index={i} sourcesLabel={c.sourcesLabel} slug={post.slug} checkCopy={checkCopy} />
+                  <Block key={i} block={block} index={i} sourcesLabel={c.sourcesLabel} slug={post.slug} checkCopy={checkCopy} ugc={post.byReader} />
                 ))}
               </div>
               {adIndex < post.content.length && !post.byReader && (
@@ -513,7 +534,7 @@ export default function Post() {
               {adIndex < post.content.length && (
                 <div className="prose-editorial">
                   {post.content.slice(adIndex).map((block, i) => (
-                    <Block key={adIndex + i} block={block} index={adIndex + i} sourcesLabel={c.sourcesLabel} slug={post.slug} checkCopy={checkCopy} />
+                    <Block key={adIndex + i} block={block} index={adIndex + i} sourcesLabel={c.sourcesLabel} slug={post.slug} checkCopy={checkCopy} ugc={post.byReader} />
                   ))}
                 </div>
               )}
