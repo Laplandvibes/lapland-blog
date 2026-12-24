@@ -2,11 +2,7 @@
 // Mounted once at the root (App.tsx) — triggers after 25 s OR 55 % scroll.
 
 import SharedNewsletterPopup from '../shared/NewsletterPopup';
-import { POPUP_COPY } from './newsletterPopupSite';
-// 🔴 23.9.2026 (Vesa: "tekstit ja värimaailma sivustokohtaisiksi" → "kyllä, vie kaikille"):
-// tämän sivuston oma teksti ja väri tulevat ./newsletterPopupSite.ts:stä. Alla oleva
-// 9.8.2026 kielto koski katteettomia lupauksia (hälytykset, lähetystahti), ei
-// sivustokohtaista tekstiä. Lupauskielto pätee yhä.
+// Teksti ja ulkoasu ovat verkoston yhteiset (23.12.2026). Ei lupauksia hälytyksistä eikä lähetystahdista (9.8.2026).
 import { trackNewsletterSignup } from '../lib/analytics';
 import { useLang } from '../i18n/useLang'
 import { useLocation } from 'react-router-dom';
@@ -34,7 +30,6 @@ export default function NewsletterPopup() {
   // per-blog-entry framing.
   return (
     <SharedNewsletterPopup
-      copy={POPUP_COPY}
       lang={langRaw as 'en' | 'fi' | 'de' | 'ja' | 'es' | 'pt-BR' | 'zh-CN' | 'ko' | 'fr' | 'it' | 'nl' | 'sv'}
       siteId="laplandblog"
       brandWord=".BLOG"
