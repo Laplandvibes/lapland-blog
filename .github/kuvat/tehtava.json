@@ -1,0 +1,101 @@
+[
+ {
+  "nimi": "m-etusivu",
+  "osoite": "/fi/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "vainMittari": true,
+  "oma": true,
+  "saaOlla404": true
+ },
+ {
+  "nimi": "m-start-here",
+  "osoite": "/fi/start-here/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "vainMittari": true,
+  "oma": true,
+  "saaOlla404": true
+ },
+ {
+  "nimi": "m-top-reads",
+  "osoite": "/fi/top-reads/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "vainMittari": true,
+  "oma": true,
+  "saaOlla404": true
+ },
+ {
+  "nimi": "m-destinations",
+  "osoite": "/fi/destinations/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "vainMittari": true,
+  "oma": true,
+  "saaOlla404": true
+ },
+ {
+  "nimi": "m-destinations_levi",
+  "osoite": "/fi/destinations/levi/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "vainMittari": true,
+  "oma": true,
+  "saaOlla404": true
+ },
+ {
+  "nimi": "m-stories",
+  "osoite": "/fi/stories/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "vainMittari": true,
+  "oma": true,
+  "saaOlla404": true
+ },
+ {
+  "nimi": "m-about",
+  "osoite": "/fi/about/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "vainMittari": true,
+  "oma": true,
+  "saaOlla404": true
+ },
+ {
+  "nimi": "m-category_aurora",
+  "osoite": "/fi/category/aurora/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "vainMittari": true,
+  "oma": true,
+  "saaOlla404": true
+ },
+ {
+  "nimi": "m-post_five-nights-in-a-forest-cabin",
+  "osoite": "/fi/post/five-nights-in-a-forest-cabin/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "vainMittari": true,
+  "oma": true,
+  "saaOlla404": true
+ }
+]
