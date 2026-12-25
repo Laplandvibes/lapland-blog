@@ -292,8 +292,8 @@ const fr: SectionCopy = {
         blurb: 'Une ville au bord de la baie de Botnie. En hiver, croisière sur le brise-glace Sampo. Le château de neige n’existe plus, mais il y a un parc d’hiver.',
       },
       inari: {
-        region: 'Dans le territoire sami',
-        blurb: 'Un village au bord du lac Inari. Le musée sami Siida et le centre culturel sami Sajos se trouvent dans le village.',
+        region: 'Dans le territoire sâme',
+        blurb: 'Un village au bord du lac Inari. Le musée sâme Siida et le centre culturel sâme Sajos se trouvent dans le village.',
       },
       muonio: {
         region: 'Laponie de l’Ouest, ceinture des aurores',

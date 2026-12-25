@@ -293,7 +293,7 @@ const nl: SectionCopy = {
       },
       inari: {
         region: 'In het thuisgebied van de Sámi',
-        blurb: 'Een dorp aan het Inarimeer. Het Sámi-museum Siida en het Sámi-cultuurcentrum Sajos staan in het dorp.',
+        blurb: 'Een dorp aan het Inarimeer. Het Samische museum Siida en het Samische cultuurcentrum Sajos staan in het dorp.',
       },
       muonio: {
         region: 'West-Lapland, noorderlichtgordel',
