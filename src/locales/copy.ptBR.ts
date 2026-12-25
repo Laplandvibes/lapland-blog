@@ -35,7 +35,7 @@ const ptBR: SectionCopy = {
     },
     partner: {
       title: 'Parceria com a gente',
-      body: 'Anuncie ou colabore em 27 sites sobre a Lapônia.',
+      body: 'Anuncie ou colabore em mais de 25 sites sobre a Lapônia.',
       cta: 'Entrar em contato →',
     },
     press: {
@@ -233,7 +233,7 @@ const ptBR: SectionCopy = {
       title: 'Comida e bebida',
       body: 'Onde comer de verdade: a sopa de salmão, o pão de centeio, os bares que já viram décadas melhores.',
     },
-    planAllSites: 'Ou explore os 27 sites em laplandvibes.com',
+    planAllSites: 'Ou explore todos os sites em laplandvibes.com',
     onlyEyebrow: 'Se você só ler uma',
     onlyH2: 'Leia esta.',
     onlyLead: 'A entrada mais recente do diário de campo. Temperatura real, hora real do dia, sem voz de folheto.',

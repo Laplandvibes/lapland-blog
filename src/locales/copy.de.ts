@@ -35,7 +35,7 @@ const de: SectionCopy = {
     },
     partner: {
       title: 'Partner werden',
-      body: 'Werben oder kooperieren auf 27 Lappland-Seiten.',
+      body: 'Werben oder kooperieren auf über 25 Lappland-Seiten.',
       cta: 'Kontakt aufnehmen →',
     },
     press: {
@@ -234,7 +234,7 @@ const de: SectionCopy = {
       title: 'Essen & Trinken',
       body: 'Wo es sich wirklich zu essen lohnt: die Lachssuppe, das Roggenbrot, die Bars, die bessere Jahrzehnte gesehen haben.',
     },
-    planAllSites: 'Oder alle 27 Seiten auf laplandvibes.com ansehen',
+    planAllSites: 'Oder alle Seiten auf laplandvibes.com ansehen',
     onlyEyebrow: 'Wenn Sie nur einen lesen',
     onlyH2: 'Lesen Sie diesen.',
     onlyLead: 'Der neueste Feldtagebuch-Eintrag. Echte Temperatur, echte Uhrzeit, kein Broschüren-Ton.',

@@ -35,7 +35,7 @@ const fi: SectionCopy = {
     },
     partner: {
       title: 'Kumppaniksi',
-      body: 'Mainosta tai tee yhteistyötä 27 Lappi-sivustolla.',
+      body: 'Mainosta tai tee yhteistyötä yli 25 Lappi-sivustolla.',
       cta: 'Ota yhteyttä →',
     },
     press: {
@@ -233,7 +233,7 @@ const fi: SectionCopy = {
       title: 'Ruoka ja juoma',
       body: 'Missä oikeasti kannattaa syödä: lohikeitto, ruisleipä, baarit jotka muistavat paremmat vuosikymmenet.',
     },
-    planAllSites: 'Tai selaa kaikkia 27 sivustoa osoitteessa laplandvibes.com',
+    planAllSites: 'Tai selaa kaikkia sivustoja osoitteessa laplandvibes.com',
     onlyEyebrow: 'Jos luet vain yhden',
     onlyH2: 'Lue tämä.',
     onlyLead: 'Uusin kenttäpäiväkirjamerkintä. Oikea lämpötila, oikea kellonaika, ei esiteääntä.',

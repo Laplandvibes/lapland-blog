@@ -35,7 +35,7 @@ const ja: SectionCopy = {
     },
     partner: {
       title: 'パートナーシップ',
-      body: '21以上のラップランド関連サイトでの広告・コラボレーション。',
+      body: '25以上のラップランド関連サイトでの広告・コラボレーション。',
       cta: 'お問い合わせ →',
     },
     press: {
@@ -233,7 +233,7 @@ const ja: SectionCopy = {
       title: '食事と飲み物',
       body: '実際に食べに行くべき場所：サーモンスープ、ライ麦パン、より良かった時代を知るバー。',
     },
-    planAllSites: 'またはlaplandvibes.comで27のサイトすべてを見る',
+    planAllSites: 'またはlaplandvibes.comですべてのサイトを見る',
     onlyEyebrow: 'もし一本だけ読むなら',
     onlyH2: 'これを読んでください。',
     onlyLead: '最新のフィールドジャーナル記事。本物の気温、本物の時間、パンフレット調なし。',

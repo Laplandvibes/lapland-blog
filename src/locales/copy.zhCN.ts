@@ -35,7 +35,7 @@ const zhCN: SectionCopy = {
     },
     partner: {
       title: '合作机会',
-      body: '在超过27个拉普兰相关网站上投放广告或开展合作。',
+      body: '在 25 个以上的拉普兰相关网站上投放广告或开展合作。',
       cta: '联系我们 →',
     },
     press: {
@@ -233,7 +233,7 @@ const zhCN: SectionCopy = {
       title: '美食与饮品',
       body: '真正值得一去的地方：三文鱼汤、黑麦面包，还有那些见过更好年代的酒吧。',
     },
-    planAllSites: '或浏览 laplandvibes.com 上的全部 27 个网站',
+    planAllSites: '或浏览 laplandvibes.com 上的全部网站',
     onlyEyebrow: '如果您只读一篇',
     onlyH2: '就读这一篇。',
     onlyLead: '田野日志最新的一篇。真实的气温、真实的时刻，没有宣传册的腔调。',
