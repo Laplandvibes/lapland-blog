@@ -13,6 +13,7 @@ import { usePosts } from '../hooks/usePosts';
 import { useSeo, canonicalUrl } from '../lib/seo';
 import { useJsonLd, websiteSchema, breadcrumbSchema } from '../lib/jsonld';
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang';
+import { sisterHref } from '../lib/sisterHref';
 import { COPY } from '../locales/copy';
 import { postTextLang } from '../lib/postLang';
 import { Erotinrivi, erotinOsat } from '../shared/Erotin';
@@ -182,7 +183,7 @@ export default function StartHere() {
                 kicker={c.planStay.kicker}
                 title={c.planStay.title}
                 body={c.planStay.body}
-                href="https://laplandstays.com"
+                href={sisterHref('https://laplandstays.com', lang)}
                 cta="laplandstays.com"
                 img="/images/plan-stay-1200.webp"
                 gradient="from-vibe-pink/45 via-night/25 to-night"
@@ -194,7 +195,7 @@ export default function StartHere() {
                 kicker={c.planTransport.kicker}
                 title={c.planTransport.title}
                 body={c.planTransport.body}
-                href="https://laplandtransport.com"
+                href={sisterHref('https://laplandtransport.com', lang)}
                 cta="laplandtransport.com"
                 img="/images/plan-transport-1200.webp"
                 gradient="from-sky-500/45 via-night/25 to-night"
@@ -206,7 +207,7 @@ export default function StartHere() {
                 kicker={c.planDo.kicker}
                 title={c.planDo.title}
                 body={c.planDo.body}
-                href="https://laplandactivities.fi"
+                href={sisterHref('https://laplandactivities.fi', lang)}
                 cta="laplandactivities.fi"
                 img="/images/plan-do-1200.webp"
                 gradient="from-cyan-500/45 via-night/25 to-night"
@@ -218,7 +219,7 @@ export default function StartHere() {
                 kicker={c.planEat.kicker}
                 title={c.planEat.title}
                 body={c.planEat.body}
-                href="https://laplanddining.com"
+                href={sisterHref('https://laplanddining.com', lang)}
                 cta="laplanddining.com"
                 img="/images/plan-eat-1200.webp"
                 gradient="from-orange-500/45 via-night/25 to-night"
@@ -227,7 +228,7 @@ export default function StartHere() {
           </div>
           <div className="mt-10 text-center">
             <a
-              href="https://laplandvibes.com"
+              href={sisterHref('https://laplandvibes.com', lang)}
               target="_blank"
               rel="noopener"
               className="lv-tap inline-flex items-center gap-2 text-pink hover:text-snow text-sm font-semibold transition-colors"
