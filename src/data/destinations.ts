@@ -44,7 +44,7 @@ export const DESTINATIONS: Destination[] = [
     name: 'Levi',
     localName: { ja: 'レヴィ' },
     region: 'West Lapland, fell country',
-    blurb: "Finland's biggest ski resort. Direct flights from Helsinki in winter. Family-friendly basecamp.",
+    blurb: "Levi is a ski resort and village in Kittilä, 15 km from the airport. A family-friendly base.",
     hero: '/images/dest-levi-1200.webp',
   },
   {
@@ -68,7 +68,7 @@ export const DESTINATIONS: Destination[] = [
     name: 'Muonio',
     localName: { ja: 'ムオニオ' },
     region: 'West Lapland, northern lights belt',
-    blurb: 'Pallas-Yllästunturi national park edge. Among the highest aurora-visibility readings in Europe.',
+    blurb: 'Muonio, on the edge of Pallas-Yllästunturi National Park. Fells, dark skies and quiet.',
     hero: '/images/dest-muonio-1200.webp',
   },
   {
@@ -84,7 +84,7 @@ export const DESTINATIONS: Destination[] = [
     name: 'Kemijärvi',
     localName: { ja: 'ケミヤルヴィ' },
     region: 'East Lapland, lake country',
-    blurb: "Finland's northernmost city. A big lake and a dozen cabins within walking distance. Quiet.",
+    blurb: "Kemijärvi is Finland’s northernmost city, with its centre on the shore of a big lake. Quiet.",
     hero: '/images/dest-kemijarvi-1200.webp',
   },
 ];

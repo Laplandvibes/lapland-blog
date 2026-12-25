@@ -336,7 +336,7 @@ const zhCN: SectionCopy = {
       },
       levi: {
         region: '西拉普兰，山地地带',
-        blurb: '芬兰最大的滑雪度假地。冬季有赫尔辛基直飞航班。适合全家的大本营。',
+        blurb: '莱维是基蒂莱的滑雪度假村与村庄，距机场15公里，适合家庭作为落脚点。',
       },
       kemi: {
         region: '波的尼亚湾沿岸',
@@ -348,7 +348,7 @@ const zhCN: SectionCopy = {
       },
       muonio: {
         region: '西拉普兰，极光带',
-        blurb: 'Pallas-Yllästunturi 国家公园的边缘。极光可见度在欧洲名列前茅。',
+        blurb: '穆奥尼奥位于帕拉斯-于拉斯山国家公园边缘，有山丘、黑暗的夜空和宁静。',
       },
       yllas: {
         region: '西拉普兰，山地地带',
@@ -356,7 +356,7 @@ const zhCN: SectionCopy = {
       },
       kemijarvi: {
         region: '东拉普兰，湖区',
-        blurb: '芬兰最北端的城市。一片大湖，步行可达的十几间小屋。安静。',
+        blurb: '凯米耶尔维是芬兰最北的城市，市中心坐落在大湖岸边，十分安静。',
       },
     },
     placeImageAlt: '{place}，芬兰拉普兰',
