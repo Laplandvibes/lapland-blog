@@ -4,7 +4,7 @@
       "faq": [
         {
           "q": "How do I start a travel blog on lapland.blog?",
-          "a": "Tap Add a photo and sign in with email or Google. Pick a photo from your phone, choose the place and, if you like, write a line about what happened. The date comes from the photo and the temperature from the Finnish Meteorological Institute. Your posts collect on your trip page at lapland.blog/by/your-name. There is nothing to install."
+          "a": "Tap Add a photo and sign in with email or Google. Pick a photo, a place and a line of text if you like. The date is read from the photo. The temperature comes from the Finnish Meteorological Institute. We read your first post before it goes live. Later ones appear right away at lapland.blog/by/your-name."
         },
         {
           "q": "Is lapland.blog free?",
@@ -28,7 +28,7 @@
       "faq": [
         {
           "q": "Miten aloitan matkablogin lapland.blogissa?",
-          "a": "Paina Lisää kuva -nappia ja kirjaudu sähköpostilla tai Google-tilillä. Valitse kuva puhelimesta, valitse paikka ja kirjoita halutessasi rivi siitä, mitä tapahtui. Päivä luetaan kuvasta ja lämpötila haetaan Ilmatieteen laitokselta. Julkaisusi kertyvät matkasivullesi osoitteeseen lapland.blog/by/oma-nimi. Mitään ei tarvitse asentaa."
+          "a": "Paina Lisää kuva ja kirjaudu sähköpostilla tai Google-tilillä. Valitse kuva, paikka ja halutessasi rivi tekstiä. Päivä luetaan kuvasta. Lämpötila haetaan Ilmatieteen laitokselta. Luemme ensimmäisen juttusi ennen julkaisua. Seuraavat näkyvät heti osoitteessa lapland.blog/by/oma-nimi."
         },
         {
           "q": "Onko lapland.blog ilmainen?",
@@ -52,7 +52,7 @@
       "faq": [
         {
           "q": "Wie starte ich einen Reiseblog auf lapland.blog?",
-          "a": "Tippen Sie auf „Foto hinzufügen“ und melden Sie sich per E-Mail oder mit Google an. Wählen Sie ein Foto von Ihrem Handy und den Ort aus und schreiben Sie, wenn Sie möchten, eine Zeile dazu, was passiert ist. Das Datum wird aus dem Foto gelesen, die Temperatur stammt vom Finnischen Meteorologischen Institut. Ihre Beiträge sammeln sich auf Ihrer Reiseseite unter lapland.blog/by/ihr-name. Es gibt nichts zu installieren."
+          "a": "Tippen Sie auf „Foto hinzufügen“ und melden Sie sich mit E-Mail oder Google an. Wählen Sie ein Foto, einen Ort und, wenn Sie möchten, eine Zeile Text. Das Datum wird aus dem Foto gelesen. Die Temperatur kommt vom Finnischen Meteorologischen Institut. Wir lesen Ihren ersten Beitrag, bevor er erscheint. Die nächsten sind sofort unter lapland.blog/by/ihr-name sichtbar."
         },
         {
           "q": "Ist lapland.blog kostenlos?",
@@ -76,7 +76,7 @@
       "faq": [
         {
           "q": "lapland.blog で旅行ブログはどう始めますか？",
-          "a": "「写真を追加」をタップして、メールアドレスまたはGoogleでサインインします。スマホの写真と場所を選び、あったことを一行書きたければ書いてください。日付は写真から読み取られ、気温はフィンランド気象研究所から取得されます。投稿は lapland.blog/by/あなたの名前 のあなたの旅のページにたまっていきます。インストールは不要です。"
+          "a": "「写真を追加」をタップし、メールアドレスまたはGoogleでサインインします。写真と場所を選び、書きたければ一行添えてください。日付は写真から読み取られます。気温はフィンランド気象研究所から取得します。最初の投稿は、公開前に私たちが読みます。次からの投稿は lapland.blog/by/あなたの名前 にすぐ表示されます。"
         },
         {
           "q": "lapland.blog は無料ですか？",
@@ -100,7 +100,7 @@
       "faq": [
         {
           "q": "¿Cómo empiezo un blog de viaje en lapland.blog?",
-          "a": "Pulse «Agregar una foto» e inicie sesión con su correo electrónico o con Google. Elija una foto de su teléfono y el lugar y, si quiere, escriba una línea sobre lo que pasó. La fecha se toma de la foto y la temperatura, del Instituto Meteorológico Finlandés. Sus publicaciones se reúnen en su página de viaje, en lapland.blog/by/su-nombre. No hay nada que instalar."
+          "a": "Pulse «Agregar una foto» e inicie sesión con su correo o con Google. Elija una foto, un lugar y, si quiere, una línea de texto. La fecha se toma de la foto. La temperatura viene del Instituto Meteorológico Finlandés. Leemos su primera publicación antes de que salga. Las siguientes aparecen al momento en lapland.blog/by/su-nombre."
         },
         {
           "q": "¿Es gratis usar lapland.blog?",
@@ -124,7 +124,7 @@
       "faq": [
         {
           "q": "Como começo um blog de viagem no lapland.blog?",
-          "a": "Toque em Adicionar foto e entre com e-mail ou com o Google. Escolha uma foto do seu celular e o lugar e, se quiser, escreva uma linha sobre o que aconteceu. A data vem da foto e a temperatura vem do Instituto Meteorológico Finlandês. Suas publicações ficam reunidas na sua página de viagem, em lapland.blog/by/seu-nome. Não há nada para instalar."
+          "a": "Toque em Adicionar foto e entre com e-mail ou Google. Escolha uma foto, um lugar e, se quiser, uma linha de texto. A data vem da foto. A temperatura vem do Instituto Meteorológico Finlandês. Lemos sua primeira publicação antes de ela ir ao ar. As próximas aparecem na hora em lapland.blog/by/seu-nome."
         },
         {
           "q": "O lapland.blog é gratuito?",
@@ -148,7 +148,7 @@
       "faq": [
         {
           "q": "如何在 lapland.blog 上开始一个旅行博客？",
-          "a": "点按“添加照片”，用邮箱或 Google 账号登录。从手机里选一张照片，再选择地点，如果愿意，可以写一句当时发生了什么。日期会从照片中读取，气温来自芬兰气象研究所。您的记录会汇集在您的旅行主页 lapland.blog/by/用户名 上。无需安装任何东西。"
+          "a": "点按“添加照片”，用邮箱或 Google 账号登录。选择照片和地点，愿意的话再写一句话。日期会从照片中读取。气温来自芬兰气象研究所。您的第一篇内容发布前，我们会先看一遍。之后的内容会立即显示在 lapland.blog/by/用户名 上。"
         },
         {
           "q": "lapland.blog 免费吗？",
@@ -172,7 +172,7 @@
       "faq": [
         {
           "q": "lapland.blog에서 여행 블로그를 어떻게 시작하나요?",
-          "a": "“사진 추가”를 누르고 이메일이나 Google 계정으로 로그인하세요. 휴대폰에서 사진을 고르고 장소를 정한 뒤, 원하면 무슨 일이 있었는지 한 줄 적으면 됩니다. 날짜는 사진에서 읽어 오고 기온은 핀란드 기상연구소에서 가져옵니다. 게시물은 lapland.blog/by/내이름 주소의 여행 페이지에 차곡차곡 모입니다. 설치할 것은 없습니다."
+          "a": "“사진 추가”를 누르고 이메일이나 Google로 로그인하세요. 사진과 장소를 고르고, 원하면 한 줄을 적으세요. 날짜는 사진에서 읽어 옵니다. 기온은 핀란드 기상연구소에서 가져옵니다. 첫 글은 공개하기 전에 저희가 읽습니다. 그다음 글은 lapland.blog/by/내이름 주소에 바로 보입니다."
         },
         {
           "q": "lapland.blog는 무료인가요?",
@@ -196,7 +196,7 @@
       "faq": [
         {
           "q": "Comment démarrer un blog de voyage sur lapland.blog ?",
-          "a": "Appuyez sur «\\u00A0Ajouter une photo\\u00A0» et connectez-vous avec votre adresse e-mail ou avec Google. Choisissez une photo dans votre téléphone, puis le lieu et, si vous le souhaitez, écrivez une ligne sur ce qui s’est passé. La date est lue sur la photo et la température vient de l’Institut météorologique finlandais. Vos publications se rassemblent sur votre page de voyage, à l’adresse lapland.blog/by/votre-nom. Il n’y a rien à installer."
+          "a": "Appuyez sur « Ajouter une photo » et connectez-vous avec votre e-mail ou Google. Choisissez une photo, un lieu et, si vous le souhaitez, une ligne de texte. La date est lue sur la photo. La température vient de l’Institut météorologique finlandais. Nous lisons votre premier article avant sa publication. Les suivants s’affichent aussitôt sur lapland.blog/by/votre-nom."
         },
         {
           "q": "lapland.blog est-il gratuit ?",
@@ -220,7 +220,7 @@
       "faq": [
         {
           "q": "Come avvio un blog di viaggio su lapland.blog?",
-          "a": "Tocchi «Aggiungi una foto» e acceda con la Sua e-mail o con Google. Scelga una foto dal telefono e il luogo e, se vuole, scriva una riga su cosa è successo. La data viene letta dalla foto e la temperatura arriva dall’Istituto meteorologico finlandese. Le Sue pubblicazioni si raccolgono nella Sua pagina di viaggio, all’indirizzo lapland.blog/by/il-suo-nome. Non c’è nulla da installare."
+          "a": "Tocchi «Aggiungi una foto» e acceda con la Sua e-mail o con Google. Scelga una foto, un luogo e, se vuole, una riga di testo. La data viene letta dalla foto. La temperatura arriva dall’Istituto meteorologico finlandese. Leggiamo il Suo primo racconto prima di pubblicarlo. I successivi compaiono subito su lapland.blog/by/il-suo-nome."
         },
         {
           "q": "lapland.blog è gratuito?",
@@ -244,7 +244,7 @@
       "faq": [
         {
           "q": "Hoe begin ik een reisblog op lapland.blog?",
-          "a": "Tik op “Foto toevoegen” en log in met e-mail of Google. Kies een foto van uw telefoon en de plek en schrijf, als u wilt, een regel over wat er gebeurde. De datum wordt uit de foto gelezen en de temperatuur komt van het Fins Meteorologisch Instituut. Uw berichten verzamelen zich op uw reispagina op lapland.blog/by/uw-naam. U hoeft niets te installeren."
+          "a": "Tik op “Foto toevoegen” en log in met e-mail of Google. Kies een foto, een plek en, als u wilt, een regel tekst. De datum wordt uit de foto gelezen. De temperatuur komt van het Fins Meteorologisch Instituut. Wij lezen uw eerste bericht voordat het online komt. Volgende berichten zijn meteen zichtbaar op lapland.blog/by/uw-naam."
         },
         {
           "q": "Is lapland.blog gratis?",
@@ -268,7 +268,7 @@
       "faq": [
         {
           "q": "Hur startar jag en reseblogg på lapland.blog?",
-          "a": "Tryck på Lägg till ett foto och logga in med e-post eller Google. Välj ett foto från mobilen och en plats, och skriv gärna en rad om vad som hände. Datumet läses av från fotot och temperaturen hämtas från Meteorologiska institutet. Dina inlägg samlas på din resesida på lapland.blog/by/ditt-namn. Det finns inget att installera."
+          "a": "Tryck på Lägg till ett foto och logga in med e-post eller Google. Välj ett foto, en plats och en rad text om du vill. Datumet läses av från fotot. Temperaturen hämtas från Meteorologiska institutet. Vi läser ditt första inlägg innan det publiceras. De följande syns direkt på lapland.blog/by/ditt-namn."
         },
         {
           "q": "Är lapland.blog gratis att använda?",
