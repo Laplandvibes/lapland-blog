@@ -30,7 +30,7 @@ const fr: SectionCopy = {
       kicker: 'Carnet de voyage en Laponie',
       line1: 'Une photo suffit.',
       line2: 'Votre blog commence là.',
-      lead: 'Ajoutez une photo depuis votre téléphone et choisissez le lieu. Nous récupérons la température de cet instant auprès de l’Institut météorologique finlandais, et vous obtenez une carte pour vos stories Instagram, plus votre propre page de voyage que vos amis peuvent suivre.',
+      lead: 'Une photo suffit. Ajoutez-la depuis votre téléphone et choisissez le lieu. Nous récupérons la température auprès de l’Institut météorologique finlandais. Vous obtenez une image pour votre story Instagram et une page de voyage dont vous pouvez envoyer le lien à vos amis.',
       cta: 'Ajouter une première photo',
       cta2: 'Voir un exemple',
       fine: 'Gratuit, et rien à installer.',
@@ -118,7 +118,7 @@ const fr: SectionCopy = {
     faq: [
       {
         q: "Comment démarrer un blog de voyage sur lapland.blog ?",
-        a: "Appuyez sur «\u00A0Ajouter une photo\u00A0» et connectez-vous avec votre adresse e-mail ou avec Google. Choisissez une photo dans votre téléphone, puis le lieu et, si vous le souhaitez, écrivez une ligne sur ce qui s’est passé. La date est lue sur la photo et la température vient de l’Institut météorologique finlandais. Vos publications se rassemblent sur votre page de voyage, à l’adresse lapland.blog/by/votre-nom. Il n’y a rien à installer.",
+        a: "Appuyez sur « Ajouter une photo » et connectez-vous avec votre e-mail ou Google. Choisissez une photo, un lieu et, si vous le souhaitez, une ligne de texte. La date est lue sur la photo. La température vient de l’Institut météorologique finlandais. Nous lisons votre premier article avant sa publication. Les suivants s’affichent aussitôt sur lapland.blog/by/votre-nom.",
       },
       {
         q: "lapland.blog est-il gratuit ?",
@@ -198,15 +198,15 @@ const fr: SectionCopy = {
     eyebrow: 'À propos de la plateforme',
     h1: 'Un carnet de voyage qui mérite d’être conservé.',
     lead:
-      'Lapland.blog est une plateforme gratuite de carnet de voyage pour les visiteurs de la Laponie finlandaise. Épinglez l’endroit où vous avez vu les aurores. Photographiez le chalet. Notez ce que la température faisait. Au moment de rentrer, vous avez un blog de votre voyage : que vos amis peuvent vraiment suivre, et que vous aurez encore envie de relire dans cinq ans.',
+      'Lapland.blog est un journal de voyage gratuit pour ceux qui voyagent en Laponie. Ajoutez une photo, choisissez le lieu et écrivez une ligne. De retour chez vous, tout le voyage tient sur une page.',
     intro:
       'Lapland.blog est un vrai blog de voyage, lent, porté par la photo, hébergé sous un nom qui reçoit déjà du trafic, conservé aussi longtemps que vous le voulez.',
     howHeading: 'Comment ça marche',
-    howStepPin: 'Épinglez le chalet, le restaurant, le spot de ciel noir. Construisez votre itinéraire avant de partir.',
+    howStepPin: 'Choisissez une photo dans votre téléphone et le lieu où vous étiez. La date est lue sur la photo.',
     howStepWrite: 'Écrivez en chemin, depuis le chalet, la voiture, le sauna. Ajoutez des photos, la température et le goût de la soupe.',
-    howStepShare: 'Vos entrées deviennent un blog public sur lapland.blog/by/votre-nom. Vos proches peuvent suivre ; chaque entrée s’exporte en story Instagram.',
+    howStepShare: 'Envoyez le lien à vos amis ou partagez l’image dans votre story Instagram. Le lien s’ouvre sans compte.',
     howBody:
-      'Connectez-vous par e-mail ou Google. Recevez votre coin à lapland.blog/me. Chaque entrée se compose d’une image principale, d’une épingle de lieu et des mots que vous voulez dire. Sauvegardez en brouillon, publiez quand c’est prêt, partagez le lien à vos amis. Chaque entrée publiée est indexée et cherchable, et votre voyage devient un petit morceau de la grande archive de la Laponie.',
+      'Connectez-vous avec votre e-mail ou Google. Nous lisons votre premier article avant sa publication. Ensuite, vos articles s’affichent aussitôt. Google peut afficher un article s’il contient au moins 300 caractères de texte. Nous n’enregistrons pas l’endroit exact de la photo.',
     freeHeading: 'Ce qui est gratuit',
     freeBody:
       'Écrire des entrées. Héberger votre blog de voyage sous lapland.blog/by/votre-nom. Photos. Newsletter. Pas de paywall, pas de formule premium côté auteur.',
@@ -272,7 +272,7 @@ const fr: SectionCopy = {
     dontSeeEyebrow: 'Votre lieu n’y est pas ?',
     plantH2: 'Votre lieu manque ?',
     plantLead:
-      'Vous partez ailleurs ? Sodankylä, Posio, Kilpisjärvi, Hetta. Écrivez la première entrée depuis là-bas et nous l’ajouterons à la carte.',
+      'Un lieu que vous avez visité manque dans la liste ? Sodankylä, Posio, Kilpisjärvi ou Hetta. Ajoutez une photo prise là-bas et écrivez le nom du lieu.',
     plantCta: 'Lancer votre blog',
     places: {
       rovaniemi: {
@@ -289,11 +289,11 @@ const fr: SectionCopy = {
       },
       kemi: {
         region: 'Côte du golfe de Botnie',
-        blurb: 'Château de neige, sorties en brise-glace et la côte la plus méridionale de Laponie. Terrain plus plat, air salin, aurores sur la mer.',
+        blurb: 'Une ville au bord de la baie de Botnie. En hiver, croisière sur le brise-glace Sampo. Le château de neige n’existe plus, mais il y a un parc d’hiver.',
       },
       inari: {
-        region: 'Cœur du pays sami',
-        blurb: 'Le troisième lac de Finlande. Le centre culturel sami Siida. Là où la Laponie semble la plus éloignée de l’Europe.',
+        region: 'Dans le territoire sami',
+        blurb: 'Un village au bord du lac Inari. Le musée sami Siida et le centre culturel sami Sajos se trouvent dans le village.',
       },
       muonio: {
         region: 'Laponie de l’Ouest, ceinture des aurores',
@@ -305,7 +305,7 @@ const fr: SectionCopy = {
       },
       kemijarvi: {
         region: 'Laponie de l’Est, pays des lacs',
-        blurb: 'Kemijärvi est la ville la plus septentrionale de Finlande, au bord d’un grand lac. Calme.',
+        blurb: 'La ville la plus au nord de la Finlande. Le centre est au bord d’un grand lac.',
       },
     },
     placeImageAlt: '{place}, Laponie finlandaise',
@@ -418,7 +418,7 @@ const fr: SectionCopy = {
         name: 'Gens',
         tagline: 'Qui l’on rencontre là-haut.',
         description:
-          'Éleveurs de rennes, pisteurs, maîtres de sauna et inconnus dans les halls d’hôtel. La Laponie est silencieuse, mais jamais vide.',
+          'Des articles sur les gens qui vivent et travaillent en Laponie.',
         metaTitle: 'Les gens de la Laponie finlandaise',
         metaDescription:
           'Éleveurs de rennes, pisteurs, maîtres de sauna et inconnus dans les halls d’hôtel. La Laponie est silencieuse, mais jamais vide.',
@@ -427,7 +427,7 @@ const fr: SectionCopy = {
         name: 'Équipement',
         tagline: 'Ce qui survit à −25 °C.',
         description:
-          'Bottes, gants, couches, batteries, choix d’appareil photo. Ce qui marche vraiment à −25 °C, et ce que j’ai jeté.',
+          'Que mettre dans sa valise pour juillet et quelles aires de repos de Laponie n’ont plus de bois de chauffage.',
         metaTitle: 'L’équipement qui marche en Laponie finlandaise',
         metaDescription:
           'Bottes, gants, couches, batteries et choix d’appareil photo pour la Laponie finlandaise. Ce qui marche vraiment à −25 °C, et ce que j’ai jeté.',
@@ -436,7 +436,7 @@ const fr: SectionCopy = {
         name: 'Récits',
         tagline: 'Le chemin le plus long.',
         description:
-          'Des lectures plus longues. Un voyage, une nuit, un après-midi étrange. Quand un billet demande plus de 800 mots.',
+          'Des articles plus longs sur un voyage ou une nuit.',
         metaTitle: 'Récits longs de Laponie finlandaise',
         metaDescription:
           'Lectures longues depuis la Laponie finlandaise : un voyage, une nuit, un après-midi étrange. Quand un billet demande plus de 800 mots.',
@@ -481,8 +481,8 @@ const fr: SectionCopy = {
     h1Italic: 'photo.',
     lead:
       'Connectez-vous avec votre e-mail ou Google. Nous vous menons directement à l’ajout de la photo. Choisissez une photo de votre téléphone, le lieu, et votre page voyage est prête. Ajouter et partager sont gratuits.',
-    benefit1Title: 'Épinglez votre itinéraire sur la carte de Laponie',
-    benefit1Body: 'Chalet, restaurant, spot à aurores : posez vos épingles avant de partir.',
+    benefit1Title: 'Choisir une photo et un lieu',
+    benefit1Body: 'La date est lue sur la photo. La température vient de l’Institut météorologique finlandais.',
     benefit2Title: 'Écrivez vos entrées depuis votre téléphone',
     benefit2Body: 'Depuis le chalet, la voiture, le sauna. Photos, météo, histoires.',
     benefit3Title: 'Partagez sur Instagram en un geste',
@@ -494,7 +494,7 @@ const fr: SectionCopy = {
     useDifferent: 'Utiliser une autre adresse e-mail',
     reserveEyebrow: 'Commencez par une photo',
     formH2: 'Ajoutez votre première photo',
-    formLead: 'Connectez-vous d’abord. Ensuite, choisissez une photo sur votre téléphone, le lieu et ajoutez une ligne si vous le souhaitez.',
+    formLead: 'Connectez-vous d’abord. Choisissez ensuite la photo et le lieu. Nous lisons votre premier article avant sa publication.',
     emailLabel: 'Votre e-mail',
     emailPlaceholder: 'vous@example.com',
     travelLabel: 'Quand venez-vous en Laponie ?',

@@ -81,7 +81,7 @@ const en: SectionCopy = {
       kicker: 'A travel diary for Lapland',
       line1: 'One photo is enough.',
       line2: 'Your blog starts there.',
-      lead: 'Add a photo straight from your phone and pick the place. We fetch the temperature for that moment from the Finnish Meteorological Institute, and you get a story card ready for Instagram plus your own trip page that friends can follow.',
+      lead: 'One photo is enough. Add it from your phone and pick the place. We get the temperature from the Finnish Meteorological Institute. You get a story card for Instagram and your own trip page with a link you can send to friends.',
       cta: 'Add your first photo',
       cta2: 'See an example',
       fine: 'Free, and there is no app to download.',
@@ -169,7 +169,7 @@ const en: SectionCopy = {
     faq: [
       {
         q: 'How do I start a travel blog on lapland.blog?',
-        a: 'Tap Add a photo and sign in with email or Google. Pick a photo from your phone, choose the place and, if you like, write a line about what happened. The date comes from the photo and the temperature from the Finnish Meteorological Institute. Your posts collect on your trip page at lapland.blog/by/your-name. There is nothing to install.',
+        a: 'Tap Add a photo and sign in with email or Google. Pick a photo, a place and a line of text if you like. The date is read from the photo. The temperature comes from the Finnish Meteorological Institute. We read your first post before it goes live. Later ones appear right away at lapland.blog/by/your-name.',
       },
       {
         q: 'Is lapland.blog free?',
@@ -249,15 +249,15 @@ const en: SectionCopy = {
     eyebrow: 'About the platform',
     h1: 'A travel journal worth keeping.',
     lead:
-      'Lapland.blog is a free travel-journal platform for visitors to Finnish Lapland. Pin where you saw the aurora. Photograph the cabin. Write what the temperature did. By the time you fly home you have a blog of your trip: one your friends can actually follow, and one you will still want to read in five years.',
+      'Lapland.blog is a free travel diary for visitors to Lapland. Add a photo, pick the place and write a line. Back home you have the whole trip on one page.',
     intro:
       'Lapland.blog is a real, slow, photo-led blog of your trip, hosted under a name that already gets traffic, kept for as long as you want it kept.',
     howHeading: 'How it works',
-    howStepPin: 'Pin the cabin, the restaurant, the dark-sky spot. Build your route before you fly.',
+    howStepPin: 'Pick a photo from your phone and the place where you were. The date is read from the photo.',
     howStepWrite: 'Write as you go, from the cabin, the car, the sauna. Add photos, the temperature, what the soup tasted like.',
-    howStepShare: 'Your entries become a public blog at lapland.blog/by/your-name. Friends can follow it; each post exports to an Instagram story.',
+    howStepShare: 'Send the link to friends or share the story card to Instagram. The link opens without an account.',
     howBody:
-      'Sign in with your email or Google. Get a corner of lapland.blog at lapland.blog/me. Each entry takes a hero image, a place pin, and the words you want to say. Save drafts, publish when ready, share the link to friends. Every published entry is indexed and searchable, so your trip becomes a small piece of the bigger Lapland archive.',
+      'Sign in with email or Google. We read your first post before it goes live. After that your posts appear right away. Google can show a post if it has at least 300 characters of text. We do not store the exact location of your photo.',
     freeHeading: "What's free",
     freeBody:
       'Writing entries. Hosting your travel blog under lapland.blog/by/your-name. Photos. The newsletter. There is no paywall and no premium tier on the writer side.',
@@ -323,7 +323,7 @@ const en: SectionCopy = {
     dontSeeEyebrow: "Don't see your place?",
     plantH2: 'Your place missing?',
     plantLead:
-      'Going somewhere not on this list? Sodankylä, Posio, Kilpisjärvi, Hetta. Write the first entry from there and we will add it to the map.',
+      'Is a place you visited missing from the list? Sodankylä, Posio, Kilpisjärvi or Hetta. Add a photo from there and type the name of the place.',
     plantCta: 'Start your blog',
     places: {
       rovaniemi: {
@@ -340,11 +340,11 @@ const en: SectionCopy = {
       },
       kemi: {
         region: 'Bay of Bothnia coast',
-        blurb: 'Snow castle, ice-breaker tours, and the southernmost Lapland coast. Flatter ground, salt air, sea aurora.',
+        blurb: 'A town on the Bay of Bothnia. In winter you can take a cruise on the icebreaker Sampo. The snow castle is no longer built, but the area has a winter park.',
       },
       inari: {
-        region: 'Sámi heartland',
-        blurb: "Finland's third-largest lake. The Sámi cultural centre Siida. Where Lapland feels furthest from Europe.",
+        region: 'In the Sámi homeland',
+        blurb: "A village on Lake Inari. The Sámi museum Siida and the Sámi cultural centre Sajos are in the village.",
       },
       muonio: {
         region: 'West Lapland, northern lights belt',
@@ -356,7 +356,7 @@ const en: SectionCopy = {
       },
       kemijarvi: {
         region: 'East Lapland, lake country',
-        blurb: 'Kemijärvi is Finland’s northernmost city, with its centre on the shore of a big lake. Quiet.',
+        blurb: 'Finland’s northernmost town. The centre is on the shore of a big lake.',
       },
     },
     placeImageAlt: '{place}, Finnish Lapland',
@@ -469,7 +469,7 @@ const en: SectionCopy = {
         name: 'People',
         tagline: 'Who you meet up here.',
         description:
-          'The reindeer herders, ski patrollers, sauna masters and strangers in hotel lobbies. Lapland is quiet, but never empty.',
+          'Stories about people who live and work in Lapland.',
         metaTitle: 'People of Finnish Lapland',
         metaDescription:
           'Reindeer herders, ski patrollers, sauna masters and strangers in hotel lobbies. Finnish Lapland is quiet, but never empty.',
@@ -478,7 +478,7 @@ const en: SectionCopy = {
         name: 'Gear',
         tagline: 'What survives -25°C.',
         description:
-          "Boots, gloves, layers, batteries, camera choices. What actually works at -25°C, and what I've thrown away.",
+          "What to pack for July and which Lapland rest areas no longer have firewood.",
         metaTitle: 'Gear that works in Finnish Lapland',
         metaDescription:
           "Boots, gloves, layers, batteries and camera choices for Finnish Lapland. What actually works at -25°C, and what I've thrown away.",
@@ -487,7 +487,7 @@ const en: SectionCopy = {
         name: 'Stories',
         tagline: 'The long way round.',
         description:
-          'Longer reads. Single trips, single nights, single strange afternoons. When a post wants more than 800 words.',
+          'Longer stories about one trip or one night.',
         metaTitle: 'Long reads from Finnish Lapland',
         metaDescription:
           'Longer reads from Finnish Lapland: single trips, single nights, single strange afternoons. For when a post wants more than 800 words.',
@@ -532,8 +532,8 @@ const en: SectionCopy = {
     h1Italic: 'photo.',
     lead:
       'Sign in with email or Google. We take you straight to the photo upload. Pick a photo from your phone, choose the place, and your trip page is ready. Adding and sharing are free.',
-    benefit1Title: 'Pin your route on the Lapland map',
-    benefit1Body: 'Cabin, restaurant, aurora spot: drop pins before you fly.',
+    benefit1Title: 'Pick a photo and a place',
+    benefit1Body: 'The date is read from the photo. The temperature comes from the Finnish Meteorological Institute.',
     benefit2Title: 'Write entries from your phone',
     benefit2Body: 'From the cabin, the car, the sauna. Photos, weather, stories.',
     benefit3Title: 'Share to Instagram in one tap',
@@ -545,7 +545,7 @@ const en: SectionCopy = {
     useDifferent: 'Use a different email',
     reserveEyebrow: 'Start with one photo',
     formH2: 'Add your first photo',
-    formLead: 'Sign in first. Next you choose a photo from your phone, pick the place and add a line if you like.',
+    formLead: 'Sign in first. Then pick a photo and the place. We read your first post before it goes live.',
     emailLabel: 'Your email',
     emailPlaceholder: 'you@example.com',
     travelLabel: 'When are you visiting Lapland?',

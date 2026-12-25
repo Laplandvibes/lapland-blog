@@ -81,7 +81,7 @@ const fi: SectionCopy = {
       kicker: 'Matkapäiväkirja Lapista',
       line1: 'Yksi kuva riittää.',
       line2: 'Siitä alkaa blogisi.',
-      lead: 'Lisää kuva suoraan puhelimesta ja valitse paikka. Lämpötila haetaan Ilmatieteen laitokselta kuvan hetkeltä, ja saat valmiin tarinakuvan Instagramiin sekä oman matkasivun, jota kaverit voivat seurata.',
+      lead: 'Yksi kuva riittää. Lisää se puhelimesta ja valitse paikka. Haemme lämpötilan Ilmatieteen laitokselta. Saat tarinakuvan Instagramiin ja oman matkasivun, jonka linkin voit lähettää kavereille.',
       cta: 'Lisää ensimmäinen kuva',
       cta2: 'Katso esimerkki',
       fine: 'Maksuton, eikä sovellusta tarvitse ladata.',
@@ -169,7 +169,7 @@ const fi: SectionCopy = {
     faq: [
       {
         q: 'Miten aloitan matkablogin lapland.blogissa?',
-        a: 'Paina Lisää kuva -nappia ja kirjaudu sähköpostilla tai Google-tilillä. Valitse kuva puhelimesta, valitse paikka ja kirjoita halutessasi rivi siitä, mitä tapahtui. Päivä luetaan kuvasta ja lämpötila haetaan Ilmatieteen laitokselta. Julkaisusi kertyvät matkasivullesi osoitteeseen lapland.blog/by/oma-nimi. Mitään ei tarvitse asentaa.',
+        a: 'Paina Lisää kuva ja kirjaudu sähköpostilla tai Google-tilillä. Valitse kuva, paikka ja halutessasi rivi tekstiä. Päivä luetaan kuvasta. Lämpötila haetaan Ilmatieteen laitokselta. Luemme ensimmäisen juttusi ennen julkaisua. Seuraavat näkyvät heti osoitteessa lapland.blog/by/oma-nimi.',
       },
       {
         q: 'Onko lapland.blog ilmainen?',
@@ -249,15 +249,15 @@ const fi: SectionCopy = {
     eyebrow: 'Tietoa alustasta',
     h1: 'Matkapäiväkirja, jota kannattaa säilyttää.',
     lead:
-      'Lapland.blog on ilmainen matkapäiväkirja-alusta Suomen Lappiin matkustaville. Merkitse paikka, jossa näit revontulet. Kuvaa mökki. Kirjoita mitä lämpötila teki. Kun lennät kotiin, sinulla on blogi matkasta: sellainen, jota kaverit voivat oikeasti seurata ja jota itse haluat lukea viiden vuoden päästä.',
+      'Lapland.blog on ilmainen matkapäiväkirja Lapissa matkustaville. Lisää kuva, valitse paikka ja kirjoita rivi. Kotona sinulla on koko matka yhdellä sivulla.',
     intro:
       'Lapland.blog on oikea, hidas, kuvavetoinen blogi matkastasi, hostattu nimellä, joka jo saa kävijöitä, ja säilytettynä niin kauan kuin haluat.',
     howHeading: 'Näin se toimii',
-    howStepPin: 'Merkitse mökki, ravintola ja pimeän taivaan paikka. Rakenna reittisi jo ennen lähtöä.',
+    howStepPin: 'Valitse kuva puhelimesta ja paikka, jossa olit. Päivä luetaan kuvasta.',
     howStepWrite: 'Kirjoita matkan aikana, mökiltä, autosta, saunasta. Lisää kuvat, lämpötila ja miltä keitto maistui.',
-    howStepShare: 'Merkinnöistäsi tulee julkinen blogi osoitteeseen lapland.blog/by/oma-nimi. Ystävät voivat seurata, ja jokaisen voi viedä Instagram-tarinaksi.',
+    howStepShare: 'Lähetä linkki kavereille tai jaa tarinakuva Instagramiin. Linkin voi avata ilman tiliä.',
     howBody:
-      'Kirjaudu sähköpostilla tai Googlella. Saat kulman lapland.blogista osoitteessa lapland.blog/me. Jokainen merkintä saa pääkuvan, paikkapinnin ja tekstit. Tallenna luonnoksia, julkaise valmiina, jaa linkki kavereille. Jokainen julkaistu merkintä indeksoituu ja on haettavissa, ja matkastasi tulee pieni pala isompaa Lapin arkistoa.',
+      'Kirjaudu sähköpostilla tai Googlella. Luemme ensimmäisen juttusi ennen julkaisua. Sen jälkeen juttusi näkyvät heti. Google voi näyttää jutun, jos siinä on vähintään 300 merkkiä tekstiä. Kuvan tarkkaa sijaintia emme tallenna.',
     freeHeading: 'Mikä on ilmaista',
     freeBody:
       'Merkintöjen kirjoittaminen. Oman matkablogin hostaaminen osoitteessa lapland.blog/by/oma-nimi. Kuvat. Uutiskirje. Kirjoittajan puolella ei ole maksumuuria eikä premium-tasoa.',
@@ -323,7 +323,7 @@ const fi: SectionCopy = {
     dontSeeEyebrow: 'Etkö löydä paikkaasi?',
     plantH2: 'Puuttuuko sinun paikkasi?',
     plantLead:
-      'Menetkö paikkaan, jota ei listalla ole? Sodankylä, Posio, Kilpisjärvi, Hetta. Kirjoita ensimmäinen merkintä sieltä, niin lisäämme sen kartalle.',
+      'Puuttuuko listalta paikka, jossa kävit? Sodankylä, Posio, Kilpisjärvi tai Hetta. Lisää kuva sieltä ja kirjoita paikan nimi.',
     plantCta: 'Aloita oma blogi',
     places: {
       rovaniemi: {
@@ -340,11 +340,11 @@ const fi: SectionCopy = {
       },
       kemi: {
         region: 'Perämeren rannikko',
-        blurb: 'Lumilinna, jäänmurtajaristeilyt ja Lapin eteläisin rannikko. Tasaisempaa maata, meri-ilmaa, revontulia meren yllä.',
+        blurb: 'Kaupunki Perämeren rannalla. Talvella pääset jäänmurtaja Sammon risteilylle. Lumilinnaa ei enää rakenneta, mutta alueella on talvipuisto.',
       },
       inari: {
-        region: 'Saamelaisalueen sydän',
-        blurb: 'Suomen kolmanneksi suurin järvi. Saamelaiskulttuurikeskus Siida. Täällä Lappi tuntuu olevan kauimpana Euroopasta.',
+        region: 'Saamelaisalueella',
+        blurb: 'Kylä Inarijärven rannalla. Saamelaismuseo Siida ja saamelaiskulttuurikeskus Sajos ovat kylässä.',
       },
       muonio: {
         region: 'Länsi-Lappi, revontulivyöhyke',
@@ -356,7 +356,7 @@ const fi: SectionCopy = {
       },
       kemijarvi: {
         region: 'Itä-Lappi, järvimaata',
-        blurb: 'Kemijärvi on Suomen pohjoisin kaupunki, ja sen keskusta on ison järven rannalla. Hiljaista.',
+        blurb: 'Suomen pohjoisin kaupunki. Keskusta on ison järven rannalla.',
       },
     },
     placeImageAlt: '{place}, Suomen Lappi',
@@ -470,7 +470,7 @@ const fi: SectionCopy = {
         name: 'Ihmiset',
         tagline: 'Keitä täällä pohjoisessa tapaa.',
         description:
-          'Poronhoitajat, rinnepäivystäjät, saunamajurit ja tuntemattomat hotellien auloissa. Lappi on hiljainen, mutta ei koskaan tyhjä.',
+          'Juttuja ihmisistä, jotka asuvat ja tekevät työtä Lapissa.',
         metaTitle: 'Suomen Lapin ihmiset',
         metaDescription:
           'Poronhoitajat, rinnepäivystäjät, saunamajurit ja tuntemattomat hotellien auloissa. Lappi on hiljainen, mutta ei koskaan tyhjä.',
@@ -479,7 +479,7 @@ const fi: SectionCopy = {
         name: 'Varusteet',
         tagline: 'Mikä kestää −25 °C.',
         description:
-          'Kengät, hanskat, kerrospukeutuminen, akut, kameravalinnat. Mikä oikeasti toimii −25 °C:ssa ja mitä olen heittänyt pois.',
+          'Mitä pakata heinäkuuksi ja millä Lapin taukopaikoilla ei enää ole polttopuita.',
         metaTitle: 'Varusteet, jotka toimivat Lapissa',
         metaDescription:
           'Kengät, hanskat, kerrospukeutuminen, akut ja kameravalinnat Suomen Lappiin. Mikä oikeasti toimii −25 °C:ssa ja mitä olen heittänyt pois.',
@@ -488,7 +488,7 @@ const fi: SectionCopy = {
         name: 'Tarinat',
         tagline: 'Pitkä tie perille.',
         description:
-          'Pidemmät luettavat. Yksittäiset matkat, yksittäiset yöt, yksittäiset oudot iltapäivät. Kun juttu vaatii yli 800 sanaa.',
+          'Pidempiä juttuja yhdestä matkasta tai yhdestä yöstä.',
         metaTitle: 'Pitkät jutut Suomen Lapista',
         metaDescription:
           'Pidemmät luettavat Suomen Lapista: yksittäiset matkat, yöt ja oudot iltapäivät. Silloin kun juttu vaatii yli 800 sanaa.',
@@ -533,8 +533,8 @@ const fi: SectionCopy = {
     h1Italic: 'kuvasi.',
     lead:
       'Kirjaudu sähköpostilla tai Googlella. Siirrymme suoraan kuvan lisäämiseen. Valitse kuva puhelimestasi, valitse paikka, niin matkasivusi on valmis. Lisääminen ja jakaminen ovat ilmaisia.',
-    benefit1Title: 'Merkitse reittisi Lapin kartalle',
-    benefit1Body: 'Mökki, ravintola, revontulipaikka: pudota pinnit ennen lentoa.',
+    benefit1Title: 'Valitse kuva ja paikka',
+    benefit1Body: 'Päivä luetaan kuvasta. Lämpötila haetaan Ilmatieteen laitokselta.',
     benefit2Title: 'Kirjoita merkinnät puhelimella',
     benefit2Body: 'Mökistä, autosta, saunasta. Kuvat, sää, tarinat.',
     benefit3Title: 'Jaa Instagramiin yhdellä napilla',
@@ -546,7 +546,7 @@ const fi: SectionCopy = {
     useDifferent: 'Käytä eri sähköpostia',
     reserveEyebrow: 'Aloita yhdestä kuvasta',
     formH2: 'Lisää ensimmäinen kuvasi',
-    formLead: 'Kirjaudu ensin. Seuraavaksi valitset kuvan puhelimestasi, paikan ja halutessasi yhden rivin tarinan.',
+    formLead: 'Kirjaudu ensin. Sitten valitset kuvan ja paikan. Luemme ensimmäisen juttusi ennen julkaisua.',
     emailLabel: 'Sähköpostisi',
     emailPlaceholder: 'sina@esimerkki.fi',
     travelLabel: 'Milloin matkustat Lappiin?',

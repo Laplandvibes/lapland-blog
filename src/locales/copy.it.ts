@@ -30,7 +30,7 @@ const it: SectionCopy = {
       kicker: 'Un diario di viaggio dalla Lapponia',
       line1: 'Basta una foto.',
       line2: 'Da lì parte il Suo blog.',
-      lead: 'Aggiunga una foto direttamente dal telefono e scelga il luogo. La temperatura di quel momento arriva dall’Istituto meteorologico finlandese, e Lei ottiene una card per le storie di Instagram e una pagina di viaggio tutta Sua, che gli amici possono seguire.',
+      lead: 'Basta una foto. La aggiunga dal telefono e scelga il luogo. Prendiamo la temperatura dall’Istituto meteorologico finlandese. Riceve un’immagine per la Sua storia di Instagram e una pagina di viaggio con un link da inviare agli amici.',
       cta: 'Aggiunga la prima foto',
       cta2: 'Veda un esempio',
       fine: 'Gratis, e non c’è nessuna app da scaricare.',
@@ -118,7 +118,7 @@ const it: SectionCopy = {
     faq: [
       {
         q: "Come avvio un blog di viaggio su lapland.blog?",
-        a: "Tocchi «Aggiungi una foto» e acceda con la Sua e-mail o con Google. Scelga una foto dal telefono e il luogo e, se vuole, scriva una riga su cosa è successo. La data viene letta dalla foto e la temperatura arriva dall’Istituto meteorologico finlandese. Le Sue pubblicazioni si raccolgono nella Sua pagina di viaggio, all’indirizzo lapland.blog/by/il-suo-nome. Non c’è nulla da installare.",
+        a: "Tocchi «Aggiungi una foto» e acceda con la Sua e-mail o con Google. Scelga una foto, un luogo e, se vuole, una riga di testo. La data viene letta dalla foto. La temperatura arriva dall’Istituto meteorologico finlandese. Leggiamo il Suo primo racconto prima di pubblicarlo. I successivi compaiono subito su lapland.blog/by/il-suo-nome.",
       },
       {
         q: "lapland.blog è gratuito?",
@@ -198,15 +198,15 @@ const it: SectionCopy = {
     eyebrow: 'La piattaforma',
     h1: 'Un diario di viaggio che vale la pena conservare.',
     lead:
-      'Lapland.blog è una piattaforma gratuita di diario di viaggio per chi visita la Lapponia finlandese. Segni dove ha visto l’aurora. Fotografi la baita. Annoti che cosa faceva la temperatura. Al rientro, avrà un blog del Suo viaggio: uno che gli amici possono davvero seguire e che fra cinque anni avrà ancora voglia di rileggere.',
+      'Lapland.blog è un diario di viaggio gratuito per chi viaggia in Lapponia. Aggiunga una foto, scelga il luogo e scriva una riga. A casa avrà tutto il viaggio in una pagina.',
     intro:
       'Lapland.blog è un vero blog di viaggio lento, centrato sulle foto, ospitato su un dominio già con traffico e conservato finché lo vorrà.',
     howHeading: 'Come funziona',
-    howStepPin: 'Segni la baita, il ristorante, il punto di cielo buio. Costruisca il Suo itinerario prima di partire.',
+    howStepPin: 'Scelga una foto dal telefono e il luogo in cui si trovava. La data viene letta dalla foto.',
     howStepWrite: 'Scriva lungo il percorso, dalla baita, dall’auto, dalla sauna. Aggiunga foto, la temperatura e il sapore della zuppa.',
-    howStepShare: 'Le Sue voci diventano un blog pubblico su lapland.blog/by/il-suo-nome. Gli amici possono seguirlo; ogni voce si esporta come storia di Instagram.',
+    howStepShare: 'Invii il link agli amici o condivida l’immagine nella Sua storia di Instagram. Il link si apre senza account.',
     howBody:
-      'Acceda con e-mail o Google. Ottenga il Suo angolo su lapland.blog/me. Ogni voce ha un’immagine principale, un luogo sulla mappa e le parole che vuole dire. Salvi le bozze, pubblichi quando è pronto, condivida il link. Ogni voce pubblicata viene indicizzata ed è ricercabile, e il Suo viaggio diventa un piccolo pezzo del più grande archivio della Lapponia.',
+      'Acceda con la Sua e-mail o con Google. Leggiamo il Suo primo racconto prima di pubblicarlo. Dopo, i Suoi racconti compaiono subito. Google può mostrare un racconto se ha almeno 300 caratteri di testo. Non salviamo la posizione esatta della foto.',
     freeHeading: 'Cos’è gratuito',
     freeBody:
       'Scrivere le voci. Ospitare il blog di viaggio sotto lapland.blog/by/il-suo-nome. Le foto. La newsletter. Lato autore non c’è paywall né piano premium.',
@@ -272,7 +272,7 @@ const it: SectionCopy = {
     dontSeeEyebrow: 'Non vede il Suo luogo?',
     plantH2: 'Manca il Suo posto?',
     plantLead:
-      'Parte per un luogo che non è in elenco? Sodankylä, Posio, Kilpisjärvi, Hetta. Scriva da lì la prima voce e la aggiungeremo alla mappa.',
+      'Nell’elenco manca un luogo che ha visitato? Sodankylä, Posio, Kilpisjärvi o Hetta. Aggiunga una foto scattata lì e scriva il nome del luogo.',
     plantCta: 'Avvii il Suo blog',
     places: {
       rovaniemi: {
@@ -289,11 +289,11 @@ const it: SectionCopy = {
       },
       kemi: {
         region: 'Costa del Golfo di Botnia',
-        blurb: 'Il castello di neve, le escursioni in rompighiaccio e la costa più meridionale della Lapponia. Terreno più piatto, aria salmastra, aurora sul mare.',
+        blurb: 'Una città sulla baia di Botnia. In inverno ci sono crociere sul rompighiaccio Sampo. Il castello di neve non si costruisce più, ma c’è un parco invernale.',
       },
       inari: {
-        region: 'Cuore della terra sami',
-        blurb: 'Il terzo lago della Finlandia. Il centro culturale sami Siida. Dove la Lapponia sembra più lontana dall’Europa.',
+        region: 'Nel territorio sami',
+        blurb: 'Un villaggio sulla riva del lago Inari. Il museo sami Siida e il centro culturale sami Sajos si trovano nel villaggio.',
       },
       muonio: {
         region: 'Lapponia occidentale, fascia dell’aurora',
@@ -305,7 +305,7 @@ const it: SectionCopy = {
       },
       kemijarvi: {
         region: 'Lapponia orientale, terra dei laghi',
-        blurb: 'Kemijärvi è la città più a nord della Finlandia, con il centro sulla riva di un grande lago. Tranquilla.',
+        blurb: 'La città più a nord della Finlandia. Il centro è sulla riva di un grande lago.',
       },
     },
     placeImageAlt: '{place}, Lapponia finlandese',
@@ -418,7 +418,7 @@ const it: SectionCopy = {
         name: 'Persone',
         tagline: 'Chi si incontra quassù.',
         description:
-          'Allevatori di renne, soccorritori delle piste, maestri di sauna e sconosciuti nelle hall degli hotel. La Lapponia è silenziosa, ma mai vuota.',
+          'Racconti di persone che vivono e lavorano in Lapponia.',
         metaTitle: 'Le persone della Lapponia finlandese',
         metaDescription:
           'Allevatori di renne, soccorritori delle piste, maestri di sauna e sconosciuti nelle hall degli hotel. La Lapponia è silenziosa, ma mai vuota.',
@@ -427,7 +427,7 @@ const it: SectionCopy = {
         name: 'Attrezzatura',
         tagline: 'Cosa sopravvive a −25 °C.',
         description:
-          'Scarponi, guanti, strati, batterie, scelte di fotocamera. Cosa funziona davvero a −25 °C e cosa ho buttato via.',
+          'Che cosa mettere in valigia per luglio e quali aree di sosta della Lapponia non hanno più legna da ardere.',
         metaTitle: 'Attrezzatura che funziona in Lapponia finlandese',
         metaDescription:
           'Scarponi, guanti, strati, batterie e scelte di fotocamera per la Lapponia finlandese. Cosa funziona davvero a −25 °C e cosa ho buttato via.',
@@ -436,7 +436,7 @@ const it: SectionCopy = {
         name: 'Racconti',
         tagline: 'La strada più lunga.',
         description:
-          'Letture più lunghe. Singoli viaggi, singole notti, singoli strani pomeriggi. Quando un post chiede più di 800 parole.',
+          'Racconti più lunghi su un viaggio o su una notte.',
         metaTitle: 'Racconti lunghi dalla Lapponia finlandese',
         metaDescription:
           'Letture lunghe dalla Lapponia finlandese: singoli viaggi, singole notti, strani pomeriggi. Per quando un post chiede più di 800 parole.',
@@ -481,8 +481,8 @@ const it: SectionCopy = {
     h1Italic: 'foto.',
     lead:
       'Acceda con l’e-mail o Google. La portiamo direttamente al caricamento della foto. Scelga una foto dal telefono, il luogo, e la Sua pagina viaggio è pronta. Aggiungere e condividere sono gratuiti.',
-    benefit1Title: 'Segni l’itinerario sulla mappa della Lapponia',
-    benefit1Body: 'Baita, ristorante, punto aurora: segni i luoghi prima di partire.',
+    benefit1Title: 'Scelga una foto e un luogo',
+    benefit1Body: 'La data viene letta dalla foto. La temperatura arriva dall’Istituto meteorologico finlandese.',
     benefit2Title: 'Scriva le voci dal telefono',
     benefit2Body: 'Dalla baita, dall’auto, dalla sauna. Foto, meteo, storie.',
     benefit3Title: 'Condivida su Instagram con un tocco',
@@ -494,7 +494,7 @@ const it: SectionCopy = {
     useDifferent: 'Usi un altro indirizzo e-mail',
     reserveEyebrow: 'Inizi con una foto',
     formH2: 'Aggiunga la Sua prima foto',
-    formLead: 'Acceda prima. Poi scelga una foto dal telefono, il luogo e aggiunga una riga se desidera.',
+    formLead: 'Prima acceda. Poi scelga la foto e il luogo. Leggiamo il Suo primo racconto prima di pubblicarlo.',
     emailLabel: 'La Sua e-mail',
     emailPlaceholder: 'nome@esempio.com',
     travelLabel: 'Quando viene in Lapponia?',

@@ -81,7 +81,7 @@ const sv: SectionCopy = {
       kicker: 'En resedagbok från Lappland',
       line1: 'Ett foto räcker.',
       line2: 'Där börjar din blogg.',
-      lead: 'Lägg till ett foto direkt från mobilen och välj plats. Temperaturen för just det ögonblicket hämtar vi från Meteorologiska institutet, och du får ett storykort till Instagram och en egen resesida som vännerna kan följa.',
+      lead: 'Ett foto räcker. Lägg till det från mobilen och välj plats. Vi hämtar temperaturen från Meteorologiska institutet. Du får en bild till din Instagram-story och en egen resesida med en länk som du kan skicka till vänner.',
       cta: 'Lägg till ditt första foto',
       cta2: 'Se ett exempel',
       fine: 'Gratis, och du behöver ingen app.',
@@ -169,7 +169,7 @@ const sv: SectionCopy = {
     faq: [
       {
         q: "Hur startar jag en reseblogg på lapland.blog?",
-        a: "Tryck på Lägg till ett foto och logga in med e-post eller Google. Välj ett foto från mobilen och en plats, och skriv gärna en rad om vad som hände. Datumet läses av från fotot och temperaturen hämtas från Meteorologiska institutet. Dina inlägg samlas på din resesida på lapland.blog/by/ditt-namn. Det finns inget att installera.",
+        a: "Tryck på Lägg till ett foto och logga in med e-post eller Google. Välj ett foto, en plats och en rad text om du vill. Datumet läses av från fotot. Temperaturen hämtas från Meteorologiska institutet. Vi läser ditt första inlägg innan det publiceras. De följande syns direkt på lapland.blog/by/ditt-namn.",
       },
       {
         q: "Är lapland.blog gratis att använda?",
@@ -249,15 +249,15 @@ const sv: SectionCopy = {
     eyebrow: 'Om plattformen',
     h1: 'En resedagbok värd att spara.',
     lead:
-      'Lapland.blog är en gratis resedagboksplattform för besökare i finska Lappland. Nåla fast var du såg norrskenet. Fotografera stugan. Skriv vad temperaturen gjorde. När du flyger hem har du en blogg om din resa: en som dina vänner faktiskt kan följa, och en du fortfarande vill läsa om fem år.',
+      'Lapland.blog är en gratis resedagbok för dig som reser i Lappland. Lägg till ett foto, välj plats och skriv en rad. När du är hemma har du hela resan på en sida.',
     intro:
       'Lapland.blog är en riktig, långsam, bildledd blogg om din resa, publicerad under ett namn som redan får trafik, sparad så länge du vill spara den.',
     howHeading: 'Så fungerar det',
-    howStepPin: 'Nåla fast stugan, restaurangen, den mörka platsen. Bygg din rutt innan du flyger.',
+    howStepPin: 'Välj ett foto från mobilen och platsen där du var. Datumet läses av från fotot.',
     howStepWrite: 'Skriv medan du reser, från stugan, bilen, bastun. Lägg till foton, temperaturen, hur soppan smakade.',
-    howStepShare: 'Dina inlägg blir en offentlig blogg på lapland.blog/by/ditt-namn. Vänner kan följa den; varje inlägg exporteras till en Instagram-story.',
+    howStepShare: 'Skicka länken till vänner eller dela bilden i din Instagram-story. Länken går att öppna utan konto.',
     howBody:
-      'Logga in med e-post eller Google. Få ett eget hörn av lapland.blog på lapland.blog/me. Varje inlägg tar en huvudbild, en platsnål och orden du vill säga. Spara utkast, publicera när du är redo, dela länken med vänner. Varje publicerat inlägg indexeras och är sökbart, så din resa blir en liten del av det större Lappland-arkivet.',
+      'Logga in med e-post eller Google. Vi läser ditt första inlägg innan det publiceras. Därefter syns dina inlägg direkt. Google kan visa ett inlägg om det har minst 300 tecken text. Vi sparar inte fotots exakta plats.',
     freeHeading: 'Vad som är gratis',
     freeBody:
       'Att skriva inlägg. Att publicera din reseblogg under lapland.blog/by/ditt-namn. Foton. Nyhetsbrevet. Det finns ingen betalvägg och ingen premiumnivå på skribentsidan.',
@@ -323,7 +323,7 @@ const sv: SectionCopy = {
     dontSeeEyebrow: 'Ser du inte din plats?',
     plantH2: 'Saknas din plats?',
     plantLead:
-      'Ska du någonstans som inte är på listan? Sodankylä, Posio, Kilpisjärvi, Hetta. Skriv det första inlägget därifrån så lägger vi till det på kartan.',
+      'Saknas en plats som du har besökt på listan? Sodankylä, Posio, Kilpisjärvi eller Hetta. Lägg till ett foto därifrån och skriv platsens namn.',
     plantCta: 'Starta din blogg',
     places: {
       rovaniemi: {
@@ -340,11 +340,11 @@ const sv: SectionCopy = {
       },
       kemi: {
         region: 'Bottenvikens kust',
-        blurb: 'Snöslott, isbrytarturer och Lapplands sydligaste kust. Flackare mark, salt luft, havsnorrsken.',
+        blurb: 'En stad vid Bottenviken. På vintern går kryssningar med isbrytaren Sampo. Snöslottet byggs inte längre, men i området finns en vinterpark.',
       },
       inari: {
-        region: 'Samernas hjärtland',
-        blurb: 'Finlands tredje största sjö. Det samiska kulturcentret Siida. Där Lappland känns längst från Europa.',
+        region: 'I samernas hembygdsområde',
+        blurb: 'En by vid Enare träsk. Samemuseet Siida och det samiska kulturcentret Sajos ligger i byn.',
       },
       muonio: {
         region: 'Västra Lappland, norrskensbältet',
@@ -356,7 +356,7 @@ const sv: SectionCopy = {
       },
       kemijarvi: {
         region: 'Östra Lappland, sjövärld',
-        blurb: 'Kemijärvi är Finlands nordligaste stad, med centrum vid en stor sjö. Lugnt.',
+        blurb: 'Finlands nordligaste stad. Centrum ligger vid stranden av en stor sjö.',
       },
     },
     placeImageAlt: '{place}, finska Lappland',
@@ -469,7 +469,7 @@ const sv: SectionCopy = {
         name: 'Människor',
         tagline: 'Vem du möter häruppe.',
         description:
-          'Renskötarna, pistvakterna, bastumästarna och främlingarna i hotellobbyer. Lappland är tyst, men aldrig tomt.',
+          'Berättelser om människor som bor och arbetar i Lappland.',
         metaTitle: 'Människor i finska Lappland',
         metaDescription:
           'Renskötare, pistvakter, bastumästare och främlingar i hotellobbyer. Finska Lappland är tyst, men aldrig tomt.',
@@ -478,7 +478,7 @@ const sv: SectionCopy = {
         name: 'Utrustning',
         tagline: 'Vad som klarar −25 °C.',
         description:
-          'Kängor, handskar, lager, batterier, kameraval. Vad som faktiskt fungerar vid −25 °C, och vad jag har slängt.',
+          'Vad du ska packa för juli och vilka rastplatser i Lappland som inte längre har ved.',
         metaTitle: 'Utrustning som fungerar i finska Lappland',
         metaDescription:
           'Kängor, handskar, lager, batterier och kameraval för finska Lappland. Vad som faktiskt fungerar vid −25 °C, och vad jag har slängt.',
@@ -487,7 +487,7 @@ const sv: SectionCopy = {
         name: 'Berättelser',
         tagline: 'Den långa vägen runt.',
         description:
-          'Längre läsning. Enskilda resor, enskilda nätter, enskilda märkliga eftermiddagar. När ett inlägg vill ha mer än 800 ord.',
+          'Längre berättelser om en resa eller en natt.',
         metaTitle: 'Långläsning från finska Lappland',
         metaDescription:
           'Längre läsning från finska Lappland: enskilda resor, enskilda nätter, enskilda märkliga eftermiddagar. För när ett inlägg vill ha mer än 800 ord.',
@@ -532,8 +532,8 @@ const sv: SectionCopy = {
     h1Italic: 'foto.',
     lead:
       'Logga in med e-post eller Google. Vi tar dig direkt till bilduppladdningen. Välj ett foto från telefonen, platsen, och din resesida är klar. Att lägga till och dela är gratis.',
-    benefit1Title: 'Nåla fast din rutt på Lapplandskartan',
-    benefit1Body: 'Stuga, restaurang, norrskensplats: sätt nålar innan du flyger.',
+    benefit1Title: 'Välj ett foto och en plats',
+    benefit1Body: 'Datumet läses av från fotot. Temperaturen hämtas från Meteorologiska institutet.',
     benefit2Title: 'Skriv inlägg från telefonen',
     benefit2Body: 'Från stugan, bilen, bastun. Foton, väder, berättelser.',
     benefit3Title: 'Dela på Instagram med ett tryck',
@@ -545,7 +545,7 @@ const sv: SectionCopy = {
     useDifferent: 'Använd en annan e-post',
     reserveEyebrow: 'Börja med ett foto',
     formH2: 'Lägg till ditt första foto',
-    formLead: 'Logga in först. Sedan väljer du ett foto från telefonen, platsen och lägger till en rad om du vill.',
+    formLead: 'Logga in först. Sedan väljer du foto och plats. Vi läser ditt första inlägg innan det publiceras.',
     emailLabel: 'Din e-post',
     emailPlaceholder: 'du@exempel.se',
     travelLabel: 'När besöker du Lappland?',

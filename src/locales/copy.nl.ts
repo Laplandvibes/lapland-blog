@@ -30,7 +30,7 @@ const nl: SectionCopy = {
       kicker: 'Een reisdagboek uit Lapland',
       line1: 'Eén foto is genoeg.',
       line2: 'Daar begint uw blog.',
-      lead: 'Voeg een foto toe rechtstreeks vanaf uw telefoon en kies de plek. De temperatuur van dat moment halen wij op bij het Fins Meteorologisch Instituut, en u krijgt een storykaart voor Instagram plus uw eigen reispagina die vrienden kunnen volgen.',
+      lead: 'Eén foto is genoeg. Voeg hem toe vanaf uw telefoon en kies de plek. Wij halen de temperatuur op bij het Fins Meteorologisch Instituut. U krijgt een afbeelding voor uw Instagram-story en een eigen reispagina met een link die u naar vrienden kunt sturen.',
       cta: 'Voeg uw eerste foto toe',
       cta2: 'Bekijk een voorbeeld',
       fine: 'Gratis, en u hoeft geen app te downloaden.',
@@ -118,7 +118,7 @@ const nl: SectionCopy = {
     faq: [
       {
         q: "Hoe begin ik een reisblog op lapland.blog?",
-        a: "Tik op “Foto toevoegen” en log in met e-mail of Google. Kies een foto van uw telefoon en de plek en schrijf, als u wilt, een regel over wat er gebeurde. De datum wordt uit de foto gelezen en de temperatuur komt van het Fins Meteorologisch Instituut. Uw berichten verzamelen zich op uw reispagina op lapland.blog/by/uw-naam. U hoeft niets te installeren.",
+        a: "Tik op “Foto toevoegen” en log in met e-mail of Google. Kies een foto, een plek en, als u wilt, een regel tekst. De datum wordt uit de foto gelezen. De temperatuur komt van het Fins Meteorologisch Instituut. Wij lezen uw eerste bericht voordat het online komt. Volgende berichten zijn meteen zichtbaar op lapland.blog/by/uw-naam.",
       },
       {
         q: "Is lapland.blog gratis?",
@@ -198,15 +198,15 @@ const nl: SectionCopy = {
     eyebrow: 'Over het platform',
     h1: 'Een reisdagboek dat u wilt bewaren.',
     lead:
-      'Lapland.blog is een gratis reisdagboekplatform voor bezoekers van Fins Lapland. Prik de plek vast waar u het noorderlicht zag. Fotografeer de hut. Schrijf op wat de temperatuur deed. Tegen de tijd dat u naar huis vliegt, hebt u een blog van uw reis: een die uw vrienden kunnen volgen, en een die u over vijf jaar nog wilt lezen.',
+      'Lapland.blog is een gratis reisdagboek voor wie door Lapland reist. Voeg een foto toe, kies de plek en schrijf een regel. Thuis hebt u de hele reis op één pagina.',
     intro:
       'Lapland.blog is een echte, langzame, fotogerichte blog van uw reis, gehost onder een naam die al verkeer trekt, zo lang bewaard als u wilt.',
     howHeading: 'Hoe het werkt',
-    howStepPin: 'Prik de hut, het restaurant, de donkere-hemelplek vast. Bouw uw route voordat u vertrekt.',
+    howStepPin: 'Kies een foto op uw telefoon en de plek waar u was. De datum wordt uit de foto gelezen.',
     howStepWrite: 'Schrijf onderweg, vanuit de hut, de auto, de sauna. Voeg foto’s toe, de temperatuur en hoe de soep smaakte.',
-    howStepShare: 'Uw berichten worden een openbare blog op lapland.blog/by/uw-naam. Vrienden kunnen volgen; elk bericht exporteert u als Instagram-story.',
+    howStepShare: 'Stuur de link naar vrienden of deel de afbeelding in uw Instagram-story. De link is zonder account te openen.',
     howBody:
-      'Meld u aan met e-mail of Google. U krijgt uw plek op lapland.blog/me. Elke notitie heeft een hoofdfoto, een plek op de kaart en de woorden die u wilt zeggen. Sla concepten op, publiceer wanneer het klaar is, deel de link met vrienden. Elke gepubliceerde notitie wordt geïndexeerd en is doorzoekbaar, en uw reis wordt een klein stukje van het grotere Lapland-archief.',
+      'Log in met e-mail of Google. Wij lezen uw eerste bericht voordat het online komt. Daarna zijn uw berichten meteen zichtbaar. Google kan een bericht tonen als het minstens 300 tekens tekst heeft. De exacte locatie van uw foto slaan wij niet op.',
     freeHeading: 'Wat gratis is',
     freeBody:
       'Notities schrijven. Uw reisblog hosten onder lapland.blog/by/uw-naam. Foto’s. De nieuwsbrief. Aan de auteurskant is er geen paywall en geen premium niveau.',
@@ -272,7 +272,7 @@ const nl: SectionCopy = {
     dontSeeEyebrow: 'Uw plek staat er niet bij?',
     plantH2: 'Ontbreekt uw plek?',
     plantLead:
-      'Gaat u naar een plek die niet in deze lijst staat? Sodankylä, Posio, Kilpisjärvi, Hetta. Schrijf van daar de eerste notitie en wij zetten hem op de kaart.',
+      'Ontbreekt er een plek die u hebt bezocht? Sodankylä, Posio, Kilpisjärvi of Hetta. Voeg een foto van daar toe en typ de naam van de plek.',
     plantCta: 'Start uw blog',
     places: {
       rovaniemi: {
@@ -289,11 +289,11 @@ const nl: SectionCopy = {
       },
       kemi: {
         region: 'Kust van de Botnische Golf',
-        blurb: 'Sneeuwkasteel, ijsbrekertochten en de zuidelijkste kust van Lapland. Vlakker terrein, zilte lucht, noorderlicht boven zee.',
+        blurb: 'Een stad aan de Botnische Baai. In de winter vaart u mee met de ijsbreker Sampo. Het sneeuwkasteel wordt niet meer gebouwd, maar er is een winterpark.',
       },
       inari: {
-        region: 'Hart van het Sámi-land',
-        blurb: 'Het op twee na grootste meer van Finland. Het Sámi-cultuurcentrum Siida. Waar Lapland het verst van Europa voelt.',
+        region: 'In het thuisgebied van de Sámi',
+        blurb: 'Een dorp aan het Inarimeer. Het Sámi-museum Siida en het Sámi-cultuurcentrum Sajos staan in het dorp.',
       },
       muonio: {
         region: 'West-Lapland, noorderlichtgordel',
@@ -305,7 +305,7 @@ const nl: SectionCopy = {
       },
       kemijarvi: {
         region: 'Oost-Lapland, merenland',
-        blurb: 'Kemijärvi is de noordelijkste stad van Finland, met het centrum aan een groot meer. Rustig.',
+        blurb: 'De noordelijkste stad van Finland. Het centrum ligt aan de oever van een groot meer.',
       },
     },
     placeImageAlt: '{place}, Fins Lapland',
@@ -418,7 +418,7 @@ const nl: SectionCopy = {
         name: 'Mensen',
         tagline: 'Wie u hier in het noorden ontmoet.',
         description:
-          'Rendierhouders, pistewachten, saunameesters en vreemden in hotellobby’s. Lapland is stil, maar nooit leeg.',
+          'Verhalen over mensen die in Lapland wonen en werken.',
         metaTitle: 'De mensen van Fins Lapland',
         metaDescription:
           'Rendierhouders, pistewachten, saunameesters en vreemden in hotellobby’s. Fins Lapland is stil, maar nooit leeg.',
@@ -427,7 +427,7 @@ const nl: SectionCopy = {
         name: 'Uitrusting',
         tagline: 'Wat −25 °C overleeft.',
         description:
-          'Laarzen, handschoenen, laagjes, batterijen, camerakeuzes. Wat echt werkt bij −25 °C en wat ik heb weggegooid.',
+          'Wat u inpakt voor juli en bij welke rustplaatsen in Lapland geen brandhout meer ligt.',
         metaTitle: 'Uitrusting die werkt in Fins Lapland',
         metaDescription:
           'Laarzen, handschoenen, laagjes, batterijen en camerakeuzes voor Fins Lapland. Wat echt werkt bij −25 °C en wat ik heb weggegooid.',
@@ -436,7 +436,7 @@ const nl: SectionCopy = {
         name: 'Verhalen',
         tagline: 'De lange weg.',
         description:
-          'Langere leesstukken. Losse reizen, losse nachten, losse vreemde middagen. Wanneer een stuk meer dan 800 woorden wil.',
+          'Langere verhalen over één reis of één nacht.',
         metaTitle: 'Lange leesstukken uit Fins Lapland',
         metaDescription:
           'Lange leesstukken uit Fins Lapland: losse reizen, losse nachten, vreemde middagen. Voor wanneer een stuk meer dan 800 woorden wil.',
@@ -481,8 +481,8 @@ const nl: SectionCopy = {
     h1Italic: 'foto toe.',
     lead:
       'Meld u aan met e-mail of Google. We brengen u direct naar het uploaden van de foto. Kies een foto van uw telefoon, de plaats, en uw reispagina staat klaar. Toevoegen en delen zijn gratis.',
-    benefit1Title: 'Prik uw route vast op de Lapland-kaart',
-    benefit1Body: 'Hut, restaurant, noorderlichtplek: zet de spelden voordat u vliegt.',
+    benefit1Title: 'Kies een foto en een plek',
+    benefit1Body: 'De datum wordt uit de foto gelezen. De temperatuur komt van het Fins Meteorologisch Instituut.',
     benefit2Title: 'Schrijf notities vanaf uw telefoon',
     benefit2Body: 'Vanuit de hut, de auto, de sauna. Foto’s, weer, verhalen.',
     benefit3Title: 'Deel in één tik op Instagram',
@@ -494,7 +494,7 @@ const nl: SectionCopy = {
     useDifferent: 'Gebruik een ander e-mailadres',
     reserveEyebrow: 'Begin met één foto',
     formH2: 'Voeg uw eerste foto toe',
-    formLead: 'Meld u eerst aan. Daarna kiest u een foto van uw telefoon, de plaats en voegt u eventueel een regel toe.',
+    formLead: 'Log eerst in. Kies daarna de foto en de plek. Wij lezen uw eerste bericht voordat het online komt.',
     emailLabel: 'Uw e-mailadres',
     emailPlaceholder: 'u@example.com',
     travelLabel: 'Wanneer bezoekt u Lapland?',

@@ -82,7 +82,7 @@ const de: SectionCopy = {
       kicker: 'Reisetagebuch für Lappland',
       line1: 'Ein Foto genügt.',
       line2: 'Dort beginnt Ihr Blog.',
-      lead: 'Laden Sie ein Foto direkt vom Handy hoch und wählen Sie den Ort. Die Temperatur holen wir für genau diesen Moment vom Finnischen Meteorologischen Institut. Sie erhalten eine fertige Story-Karte für Instagram und Ihre eigene Reiseseite, der Freunde folgen können.',
+      lead: 'Ein Foto genügt. Fügen Sie es vom Handy hinzu und wählen Sie den Ort. Wir holen die Temperatur vom Finnischen Meteorologischen Institut. Sie bekommen ein Bild für Ihre Instagram-Story und eine eigene Reiseseite, deren Link Sie Freunden schicken können.',
       cta: 'Erstes Foto hinzufügen',
       cta2: 'Beispiel ansehen',
       fine: 'Kostenlos, und eine App müssen Sie nicht herunterladen.',
@@ -170,7 +170,7 @@ const de: SectionCopy = {
     faq: [
       {
         q: "Wie starte ich einen Reiseblog auf lapland.blog?",
-        a: "Tippen Sie auf „Foto hinzufügen“ und melden Sie sich per E-Mail oder mit Google an. Wählen Sie ein Foto von Ihrem Handy und den Ort aus und schreiben Sie, wenn Sie möchten, eine Zeile dazu, was passiert ist. Das Datum wird aus dem Foto gelesen, die Temperatur stammt vom Finnischen Meteorologischen Institut. Ihre Beiträge sammeln sich auf Ihrer Reiseseite unter lapland.blog/by/ihr-name. Es gibt nichts zu installieren.",
+        a: "Tippen Sie auf „Foto hinzufügen“ und melden Sie sich mit E-Mail oder Google an. Wählen Sie ein Foto, einen Ort und, wenn Sie möchten, eine Zeile Text. Das Datum wird aus dem Foto gelesen. Die Temperatur kommt vom Finnischen Meteorologischen Institut. Wir lesen Ihren ersten Beitrag, bevor er erscheint. Die nächsten sind sofort unter lapland.blog/by/ihr-name sichtbar.",
       },
       {
         q: "Ist lapland.blog kostenlos?",
@@ -250,15 +250,15 @@ const de: SectionCopy = {
     eyebrow: 'Über die Plattform',
     h1: 'Ein Reisetagebuch, das man behalten möchte.',
     lead:
-      'Lapland.blog ist eine kostenlose Reisetagebuch-Plattform für Besucher des finnischen Lapplands. Markieren Sie, wo Sie die Nordlichter sahen. Fotografieren Sie die Hütte. Notieren Sie, was die Temperatur tat. Wenn Sie nach Hause fliegen, haben Sie einen Blog Ihrer Reise: einen, dem Ihre Freunde wirklich folgen können und den Sie in fünf Jahren noch lesen wollen.',
+      'Lapland.blog ist ein kostenloses Reisetagebuch für Lappland-Reisende. Fügen Sie ein Foto hinzu, wählen Sie den Ort und schreiben Sie eine Zeile. Zu Hause haben Sie die ganze Reise auf einer Seite.',
     intro:
       'Lapland.blog ist ein echter, ruhiger, bildgetragener Blog Ihrer Reise, gehostet unter einem Namen, der bereits Besucher anzieht, und so lange aufbewahrt, wie Sie es wünschen.',
     howHeading: 'So funktioniert es',
-    howStepPin: 'Markieren Sie die Hütte, das Restaurant, den Dark-Sky-Spot. Bauen Sie Ihre Route schon vor dem Abflug.',
+    howStepPin: 'Wählen Sie ein Foto vom Handy und den Ort, an dem Sie waren. Das Datum wird aus dem Foto gelesen.',
     howStepWrite: 'Schreiben Sie unterwegs, aus der Hütte, dem Auto, der Sauna. Fügen Sie Fotos, die Temperatur und den Geschmack der Suppe hinzu.',
-    howStepShare: 'Ihre Einträge werden zu einem öffentlichen Blog unter lapland.blog/by/ihr-name. Freunde können folgen; jeder Eintrag lässt sich als Instagram-Story exportieren.',
+    howStepShare: 'Schicken Sie den Link an Freunde oder teilen Sie das Bild in Ihrer Instagram-Story. Der Link lässt sich ohne Konto öffnen.',
     howBody:
-      'Anmelden per E-Mail oder Google. Sie bekommen Ihren Bereich unter lapland.blog/me. Jeder Eintrag bekommt ein Titelbild, einen Orts-Pin und Ihre Worte. Entwürfe speichern, bei Bereitschaft veröffentlichen, Link mit Freunden teilen. Jeder veröffentlichte Eintrag wird indexiert und ist durchsuchbar, und Ihre Reise wird Teil des größeren Lappland-Archivs.',
+      'Melden Sie sich mit E-Mail oder Google an. Wir lesen Ihren ersten Beitrag, bevor er erscheint. Danach sind Ihre Beiträge sofort sichtbar. Google kann einen Beitrag anzeigen, wenn er mindestens 300 Zeichen Text hat. Den genauen Standort Ihres Fotos speichern wir nicht.',
     freeHeading: 'Was kostenlos ist',
     freeBody:
       'Einträge schreiben. Den Reiseblog unter lapland.blog/by/ihr-name hosten. Fotos. Der Newsletter. Es gibt keine Bezahlschranke und keine Premium-Stufe auf der Schreiberseite.',
@@ -324,7 +324,7 @@ const de: SectionCopy = {
     dontSeeEyebrow: 'Ihren Ort nicht dabei?',
     plantH2: 'Fehlt Ihr Ort?',
     plantLead:
-      'Sie reisen woanders hin? Sodankylä, Posio, Kilpisjärvi, Hetta. Schreiben Sie den ersten Eintrag, wir setzen ihn auf die Karte.',
+      'Fehlt auf der Liste ein Ort, an dem Sie waren? Sodankylä, Posio, Kilpisjärvi oder Hetta. Fügen Sie ein Foto von dort hinzu und schreiben Sie den Namen des Ortes.',
     plantCta: 'Eigenen Blog starten',
     places: {
       rovaniemi: {
@@ -341,11 +341,11 @@ const de: SectionCopy = {
       },
       kemi: {
         region: 'Küste des Bottnischen Meerbusens',
-        blurb: 'Schneeschloss, Eisbrecher-Touren und die südlichste Küste Lapplands. Flacheres Land, Salzluft, Nordlichter über dem Meer.',
+        blurb: 'Eine Stadt an der Bottenwiek. Im Winter fahren Sie mit dem Eisbrecher Sampo. Die Schneeburg wird nicht mehr gebaut, dafür gibt es einen Winterpark.',
       },
       inari: {
-        region: 'Herz des Sámi-Landes',
-        blurb: 'Finnlands drittgrößter See. Das samische Kulturzentrum Siida. Hier fühlt sich Lappland am weitesten von Europa entfernt an.',
+        region: 'Im Heimatgebiet der Sámi',
+        blurb: 'Ein Dorf am Inarisee. Das Sámi-Museum Siida und das samische Kulturzentrum Sajos liegen im Dorf.',
       },
       muonio: {
         region: 'West-Lappland, Nordlichtgürtel',
@@ -357,7 +357,7 @@ const de: SectionCopy = {
       },
       kemijarvi: {
         region: 'Ost-Lappland, Seenland',
-        blurb: 'Kemijärvi ist Finnlands nördlichste Stadt, mit dem Zentrum an einem großen See. Hier ist es ruhig.',
+        blurb: 'Finnlands nördlichste Stadt. Das Zentrum liegt am Ufer eines großen Sees.',
       },
     },
     placeImageAlt: '{place}, Finnisch-Lappland',
@@ -471,7 +471,7 @@ const de: SectionCopy = {
         name: 'Menschen',
         tagline: 'Wen man hier oben trifft.',
         description:
-          'Rentierhirten, Pistenretter, Saunameister und Fremde in Hotellobbys. Lappland ist still, aber nie leer.',
+          'Geschichten über Menschen, die in Lappland leben und arbeiten.',
         metaTitle: 'Menschen in Finnisch-Lappland',
         metaDescription:
           'Rentierhirten, Pistenretter, Saunameister und Fremde in Hotellobbys. Finnisch-Lappland ist still, aber nie leer.',
@@ -480,7 +480,7 @@ const de: SectionCopy = {
         name: 'Ausrüstung',
         tagline: 'Was −25 °C übersteht.',
         description:
-          'Stiefel, Handschuhe, Schichten, Akkus, Kamerafragen. Was bei −25 °C wirklich funktioniert und was ich weggeworfen habe.',
+          'Was Sie für den Juli einpacken und an welchen Rastplätzen in Lappland es kein Brennholz mehr gibt.',
         metaTitle: 'Ausrüstung für Finnisch-Lappland',
         metaDescription:
           'Stiefel, Handschuhe, Schichten, Akkus und Kamerafragen für Finnisch-Lappland. Was bei −25 °C wirklich funktioniert und was ich weggeworfen habe.',
@@ -489,7 +489,7 @@ const de: SectionCopy = {
         name: 'Geschichten',
         tagline: 'Der lange Weg.',
         description:
-          'Längere Texte. Einzelne Reisen, einzelne Nächte, einzelne seltsame Nachmittage. Wenn ein Beitrag mehr als 800 Wörter braucht.',
+          'Längere Geschichten über eine Reise oder eine Nacht.',
         metaTitle: 'Lange Texte aus Finnisch-Lappland',
         metaDescription:
           'Längere Texte aus Finnisch-Lappland: einzelne Reisen, Nächte und seltsame Nachmittage. Für Beiträge, die mehr als 800 Wörter brauchen.',
@@ -534,8 +534,8 @@ const de: SectionCopy = {
     h1Italic: 'Foto hinzu.',
     lead:
       'Melden Sie sich mit E-Mail oder Google an. Danach geht es direkt zum Foto-Hochladen. Wählen Sie ein Foto von Ihrem Handy, den Ort, und Ihre Reise-Seite ist fertig. Hinzufügen und Teilen sind kostenlos.',
-    benefit1Title: 'Markieren Sie Ihre Route auf der Lappland-Karte',
-    benefit1Body: 'Hütte, Restaurant, Nordlicht-Spot: vor dem Flug setzen.',
+    benefit1Title: 'Foto und Ort auswählen',
+    benefit1Body: 'Das Datum wird aus dem Foto gelesen. Die Temperatur kommt vom Finnischen Meteorologischen Institut.',
     benefit2Title: 'Schreiben Sie Einträge vom Handy',
     benefit2Body: 'Aus der Hütte, dem Auto, der Sauna. Fotos, Wetter, Geschichten.',
     benefit3Title: 'Mit einem Fingertipp auf Instagram teilen',
@@ -547,7 +547,7 @@ const de: SectionCopy = {
     useDifferent: 'Andere E-Mail verwenden',
     reserveEyebrow: 'Mit einem Foto beginnen',
     formH2: 'Fügen Sie Ihr erstes Foto hinzu',
-    formLead: 'Melden Sie sich zuerst an. Danach wählen Sie ein Foto von Ihrem Handy, den Ort und wenn Sie mögen eine Zeile dazu.',
+    formLead: 'Melden Sie sich zuerst an. Dann wählen Sie das Foto und den Ort. Wir lesen Ihren ersten Beitrag, bevor er erscheint.',
     emailLabel: 'Ihre E-Mail',
     emailPlaceholder: 'name@beispiel.de',
     travelLabel: 'Wann reisen Sie nach Lappland?',
