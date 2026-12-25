@@ -233,7 +233,7 @@ const ptBR: SectionCopy = {
       title: 'Comida e bebida',
       body: 'Onde comer de verdade: a sopa de salmão, o pão de centeio, os bares que já viram décadas melhores.',
     },
-    planAllSites: 'Ou explore todos os sites em laplandvibes.com',
+    planAllSites: 'Ou explore mais de 25 sites em laplandvibes.com',
     onlyEyebrow: 'Se você só ler uma',
     onlyH2: 'Leia esta.',
     onlyLead: 'A entrada mais recente do diário de campo. Temperatura real, hora real do dia, sem voz de folheto.',

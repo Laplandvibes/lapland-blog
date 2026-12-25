@@ -182,7 +182,7 @@ const fr: SectionCopy = {
       title: 'Cuisine et boissons',
       body: 'Où aller manger pour de vrai : la soupe de saumon, le pain de seigle, les bars qui ont connu de meilleures décennies.',
     },
-    planAllSites: 'Ou parcourez tous les sites sur laplandvibes.com',
+    planAllSites: 'Ou parcourez plus de 25 sites sur laplandvibes.com',
     onlyEyebrow: 'Si vous n’en lisez qu’une',
     onlyH2: 'Lisez celle-ci.',
     onlyLead: 'La dernière entrée du carnet de terrain. Vraie température, vraie heure, sans voix de brochure.',

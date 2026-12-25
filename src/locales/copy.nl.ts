@@ -182,7 +182,7 @@ const nl: SectionCopy = {
       title: 'Eten en drinken',
       body: 'Waar u écht moet eten: de zalmsoep, het roggebrood, de bars die betere decennia hebben gekend.',
     },
-    planAllSites: 'Of bekijk alle sites op laplandvibes.com',
+    planAllSites: 'Of bekijk meer dan 25 sites op laplandvibes.com',
     onlyEyebrow: 'Als u er maar één leest',
     onlyH2: 'Lees deze.',
     onlyLead: 'De nieuwste veldnotitie. Echte temperatuur, echte tijd, geen brochurestem.',

@@ -233,7 +233,7 @@ const en: SectionCopy = {
       title: 'Food + drink',
       body: 'Where to actually eat: the salmon soup, the rye, the bars that have seen better decades.',
     },
-    planAllSites: 'Or browse all sites at laplandvibes.com',
+    planAllSites: 'Or browse more than 25 sites at laplandvibes.com',
     onlyEyebrow: 'If you only read one',
     onlyH2: 'Read this one.',
     onlyLead: 'The newest field-journal entry. Real temperature, real time of day, no brochure voice.',

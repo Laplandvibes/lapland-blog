@@ -233,7 +233,7 @@ const fi: SectionCopy = {
       title: 'Ruoka ja juoma',
       body: 'Missä oikeasti kannattaa syödä: lohikeitto, ruisleipä, baarit jotka muistavat paremmat vuosikymmenet.',
     },
-    planAllSites: 'Tai selaa kaikkia sivustoja osoitteessa laplandvibes.com',
+    planAllSites: 'Tai selaa yli 25 sivustoa osoitteessa laplandvibes.com',
     onlyEyebrow: 'Jos luet vain yhden',
     onlyH2: 'Lue tämä.',
     onlyLead: 'Uusin kenttäpäiväkirjamerkintä. Oikea lämpötila, oikea kellonaika, ei esiteääntä.',

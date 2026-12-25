@@ -233,7 +233,7 @@ const sv: SectionCopy = {
       title: 'Mat + dryck',
       body: 'Var du faktiskt ska äta: laxsoppan, rågbrödet, barerna som har sett bättre decennier.',
     },
-    planAllSites: 'Eller bläddra bland alla sajter på laplandvibes.com',
+    planAllSites: 'Eller bläddra bland fler än 25 sajter på laplandvibes.com',
     onlyEyebrow: 'Om du bara läser en',
     onlyH2: 'Läs den här.',
     onlyLead: 'Det senaste fältdagboksinlägget. Riktig temperatur, riktig tid på dygnet, ingen broschyrröst.',

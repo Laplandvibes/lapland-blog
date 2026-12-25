@@ -233,7 +233,7 @@ const es: SectionCopy = {
       title: 'Comida y bebida',
       body: 'Dónde comer de verdad: la sopa de salmón, el pan de centeno, los bares que han visto décadas mejores.',
     },
-    planAllSites: 'O explore todos los sitios en laplandvibes.com',
+    planAllSites: 'O explore más de 25 sitios en laplandvibes.com',
     onlyEyebrow: 'Si solo lee uno',
     onlyH2: 'Lea este.',
     onlyLead: 'La entrada más reciente del diario de campo. Temperatura real, hora real del día, sin voz de folleto.',
