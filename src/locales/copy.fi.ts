@@ -336,7 +336,7 @@ const fi: SectionCopy = {
       },
       levi: {
         region: 'Länsi-Lappi, tunturimaata',
-        blurb: 'Suomen suurin hiihtokeskus. Suorat lennot Helsingistä talvella. Perheystävällinen tukikohta.',
+        blurb: 'Levi on hiihtokeskus ja kylä Kittilässä, 15 km lentoasemalta. Perheystävällinen tukikohta.',
       },
       kemi: {
         region: 'Perämeren rannikko',
@@ -348,7 +348,7 @@ const fi: SectionCopy = {
       },
       muonio: {
         region: 'Länsi-Lappi, revontulivyöhyke',
-        blurb: 'Pallas-Yllästunturin kansallispuiston laita. Euroopan parhaita revontulien näkyvyyslukemia.',
+        blurb: 'Muonio Pallas-Yllästunturin kansallispuiston laidalla. Tuntureita, pimeää taivasta ja hiljaisuutta.',
       },
       yllas: {
         region: 'Länsi-Lappi, tunturimaata',
@@ -356,7 +356,7 @@ const fi: SectionCopy = {
       },
       kemijarvi: {
         region: 'Itä-Lappi, järvimaata',
-        blurb: 'Suomen pohjoisin kaupunki. Iso järvi ja tusina mökkiä kävelymatkan päässä. Hiljaista.',
+        blurb: 'Kemijärvi on Suomen pohjoisin kaupunki, ja sen keskusta on ison järven rannalla. Hiljaista.',
       },
     },
     placeImageAlt: '{place}, Suomen Lappi',

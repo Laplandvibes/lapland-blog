@@ -336,7 +336,7 @@ const en: SectionCopy = {
       },
       levi: {
         region: 'West Lapland, fell country',
-        blurb: "Finland's biggest ski resort. Direct flights from Helsinki in winter. Family-friendly basecamp.",
+        blurb: "Levi is a ski resort and village in Kittilä, 15 km from the airport. A family-friendly base.",
       },
       kemi: {
         region: 'Bay of Bothnia coast',
@@ -348,7 +348,7 @@ const en: SectionCopy = {
       },
       muonio: {
         region: 'West Lapland, northern lights belt',
-        blurb: 'Pallas-Yllästunturi national park edge. Among the highest aurora-visibility readings in Europe.',
+        blurb: 'Muonio, on the edge of Pallas-Yllästunturi National Park. Fells, dark skies and quiet.',
       },
       yllas: {
         region: 'West Lapland, fell country',
@@ -356,7 +356,7 @@ const en: SectionCopy = {
       },
       kemijarvi: {
         region: 'East Lapland, lake country',
-        blurb: 'Finland\'s northernmost city. A big lake and a dozen cabins within walking distance. Quiet.',
+        blurb: 'Kemijärvi is Finland’s northernmost city, with its centre on the shore of a big lake. Quiet.',
       },
     },
     placeImageAlt: '{place}, Finnish Lapland',

@@ -285,7 +285,7 @@ const nl: SectionCopy = {
       },
       levi: {
         region: 'West-Lapland, fjäll-land',
-        blurb: 'Het grootste skigebied van Finland. In de winter directe vluchten vanuit Helsinki. Gezinsvriendelijk basiskamp.',
+        blurb: 'Levi is een skigebied en dorp in Kittilä, 15 km van het vliegveld. Een fijne uitvalsbasis voor gezinnen.',
       },
       kemi: {
         region: 'Kust van de Botnische Golf',
@@ -297,7 +297,7 @@ const nl: SectionCopy = {
       },
       muonio: {
         region: 'West-Lapland, noorderlichtgordel',
-        blurb: 'Aan de rand van het nationale park Pallas-Yllästunturi. Een van de hoogste noorderlichtkansen van Europa.',
+        blurb: 'Muonio, aan de rand van nationaal park Pallas-Yllästunturi. Bergen, een donkere hemel en stilte.',
       },
       yllas: {
         region: 'West-Lapland, fjäll-land',
@@ -305,7 +305,7 @@ const nl: SectionCopy = {
       },
       kemijarvi: {
         region: 'Oost-Lapland, merenland',
-        blurb: 'De noordelijkste stad van Finland. Een groot meer en een dozijn hutten op loopafstand. Stil.',
+        blurb: 'Kemijärvi is de noordelijkste stad van Finland, met het centrum aan een groot meer. Rustig.',
       },
     },
     placeImageAlt: '{place}, Fins Lapland',

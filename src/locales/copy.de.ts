@@ -337,7 +337,7 @@ const de: SectionCopy = {
       },
       levi: {
         region: 'West-Lappland, Fjelllandschaft',
-        blurb: 'Finnlands größtes Skizentrum. Im Winter Direktflüge aus Helsinki. Familienfreundliches Basislager.',
+        blurb: 'Levi ist Skigebiet und Dorf in Kittilä, 15 km vom Flughafen. Ein familienfreundlicher Ausgangspunkt.',
       },
       kemi: {
         region: 'Küste des Bottnischen Meerbusens',
@@ -349,7 +349,7 @@ const de: SectionCopy = {
       },
       muonio: {
         region: 'West-Lappland, Nordlichtgürtel',
-        blurb: 'Am Rand des Pallas-Yllästunturi-Nationalparks. Hier zählen die Nordlicht-Sichtbarkeitswerte zu den höchsten Europas.',
+        blurb: 'Muonio am Rand des Nationalparks Pallas-Yllästunturi. Fjells, dunkler Himmel und Stille.',
       },
       yllas: {
         region: 'West-Lappland, Fjelllandschaft',
@@ -357,7 +357,7 @@ const de: SectionCopy = {
       },
       kemijarvi: {
         region: 'Ost-Lappland, Seenland',
-        blurb: 'Finnlands nördlichste Stadt. Ein großer See und ein Dutzend Hütten in Gehweite. Ruhig.',
+        blurb: 'Kemijärvi ist Finnlands nördlichste Stadt, mit dem Zentrum an einem großen See. Hier ist es ruhig.',
       },
     },
     placeImageAlt: '{place}, Finnisch-Lappland',

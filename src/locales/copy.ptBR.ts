@@ -336,7 +336,7 @@ const ptBR: SectionCopy = {
       },
       levi: {
         region: 'Lapônia ocidental, região dos montes',
-        blurb: 'A maior estação de esqui da Finlândia. Voos diretos de Helsinque no inverno. Acampamento-base para toda a família.',
+        blurb: 'Levi é uma estação de esqui e vila em Kittilä, a 15 km do aeroporto. Uma boa base para famílias.',
       },
       kemi: {
         region: 'Costa do golfo de Bótnia',
@@ -348,7 +348,7 @@ const ptBR: SectionCopy = {
       },
       muonio: {
         region: 'Lapônia ocidental, cinturão das auroras',
-        blurb: 'Na borda do parque nacional de Pallas-Yllästunturi. Entre os índices de visibilidade de aurora mais altos da Europa.',
+        blurb: 'Muonio, à beira do parque nacional Pallas-Yllästunturi. Montes, céu escuro e silêncio.',
       },
       yllas: {
         region: 'Lapônia ocidental, região dos montes',
@@ -356,7 +356,7 @@ const ptBR: SectionCopy = {
       },
       kemijarvi: {
         region: 'Lapônia oriental, região dos lagos',
-        blurb: 'A cidade mais ao norte da Finlândia. Um lago grande e uma dúzia de cabanas a pé. Silêncio.',
+        blurb: 'Kemijärvi é a cidade mais ao norte da Finlândia, com o centro à beira de um grande lago. Tranquila.',
       },
     },
     placeImageAlt: '{place}, Lapônia finlandesa',

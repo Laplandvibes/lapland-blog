@@ -285,7 +285,7 @@ const it: SectionCopy = {
       },
       levi: {
         region: 'Lapponia occidentale, terra dei fjäll',
-        blurb: 'La più grande stazione sciistica della Finlandia. Voli diretti da Helsinki in inverno. Campo base a misura di famiglia.',
+        blurb: 'Levi è una stazione sciistica e un paese a Kittilä, a 15 km dall’aeroporto. Una base adatta alle famiglie.',
       },
       kemi: {
         region: 'Costa del Golfo di Botnia',
@@ -297,7 +297,7 @@ const it: SectionCopy = {
       },
       muonio: {
         region: 'Lapponia occidentale, fascia dell’aurora',
-        blurb: 'Al margine del parco nazionale di Pallas-Yllästunturi. Tra i valori di visibilità dell’aurora più alti d’Europa.',
+        blurb: 'Muonio, ai margini del parco nazionale Pallas-Yllästunturi. Monti, cieli bui e silenzio.',
       },
       yllas: {
         region: 'Lapponia occidentale, terra dei fjäll',
@@ -305,7 +305,7 @@ const it: SectionCopy = {
       },
       kemijarvi: {
         region: 'Lapponia orientale, terra dei laghi',
-        blurb: 'La città più settentrionale della Finlandia. Un grande lago e una dozzina di baite a piedi. Silenzio.',
+        blurb: 'Kemijärvi è la città più a nord della Finlandia, con il centro sulla riva di un grande lago. Tranquilla.',
       },
     },
     placeImageAlt: '{place}, Lapponia finlandese',
