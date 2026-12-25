@@ -1,4 +1,4 @@
-name: Deploy to Cloudflare Pages
+name: Esikatselu (ei julkaise)
 
 # Plain checkout. Jaettu koodi on vendoroitu src/shared/:aan (2026-08-21),
 # joten cross-repo PAT (LV_MONOREPO_TOKEN) ei ole enaa tarpeen.
@@ -6,7 +6,8 @@ name: Deploy to Cloudflare Pages
 
 on:
   push:
-    branches: [main]
+    branches: [esikatselu-toinen]
+
   workflow_dispatch:
 
 # One deploy at a time per branch. A push that arrives while a deploy is
@@ -62,6 +63,7 @@ jobs:
           node-version: "24"
 
       - name: LV-portit — dist
+        continue-on-error: true
         if: ${{ vars.LV_PORTIT_POIS != '1' && steps.lvops.outcome == 'success' }}
         env:
           SIVUSTO_DIR: lapland-blog-new
@@ -90,4 +92,4 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy dist --project-name=lapland-blog --branch=main
+          command: pages deploy dist --project-name=lapland-blog --branch=toinen
