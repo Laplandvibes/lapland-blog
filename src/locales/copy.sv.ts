@@ -336,7 +336,7 @@ const sv: SectionCopy = {
       },
       levi: {
         region: 'Västra Lappland, fjällvärld',
-        blurb: 'Finlands största skidort. Direktflyg från Helsingfors på vintern. Familjevänligt basläger.',
+        blurb: 'Levi är en skidort och by i Kittilä, 15 km från flygplatsen. En familjevänlig bas.',
       },
       kemi: {
         region: 'Bottenvikens kust',
@@ -348,7 +348,7 @@ const sv: SectionCopy = {
       },
       muonio: {
         region: 'Västra Lappland, norrskensbältet',
-        blurb: 'Kanten av nationalparken Pallas-Yllästunturi. Bland de högsta norrskensvärdena i Europa.',
+        blurb: 'Muonio ligger vid kanten av Pallas-Yllästunturi nationalpark. Fjäll, mörk himmel och stillhet.',
       },
       yllas: {
         region: 'Västra Lappland, fjällvärld',
@@ -356,7 +356,7 @@ const sv: SectionCopy = {
       },
       kemijarvi: {
         region: 'Östra Lappland, sjövärld',
-        blurb: 'Finlands nordligaste stad. En stor sjö och ett dussin stugor inom gångavstånd. Tyst.',
+        blurb: 'Kemijärvi är Finlands nordligaste stad, med centrum vid en stor sjö. Lugnt.',
       },
     },
     placeImageAlt: '{place}, finska Lappland',

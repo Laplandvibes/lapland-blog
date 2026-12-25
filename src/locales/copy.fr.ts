@@ -285,7 +285,7 @@ const fr: SectionCopy = {
       },
       levi: {
         region: 'Laponie de l’Ouest, pays des fjälls',
-        blurb: 'La plus grande station de ski de Finlande. Vols directs depuis Helsinki en hiver. Camp de base familial.',
+        blurb: 'Levi est une station de ski et un village de Kittilä, à 15 km de l’aéroport. Une base pratique en famille.',
       },
       kemi: {
         region: 'Côte du golfe de Botnie',
@@ -297,7 +297,7 @@ const fr: SectionCopy = {
       },
       muonio: {
         region: 'Laponie de l’Ouest, ceinture des aurores',
-        blurb: 'En bordure du parc national de Pallas-Yllästunturi. Parmi les meilleurs taux de visibilité des aurores en Europe.',
+        blurb: 'Muonio, en bordure du parc national de Pallas-Yllästunturi. Monts, ciel noir et silence.',
       },
       yllas: {
         region: 'Laponie de l’Ouest, pays des fjälls',
@@ -305,7 +305,7 @@ const fr: SectionCopy = {
       },
       kemijarvi: {
         region: 'Laponie de l’Est, pays des lacs',
-        blurb: 'La ville la plus septentrionale de Finlande. Un grand lac et une douzaine de chalets à pied. Calme.',
+        blurb: 'Kemijärvi est la ville la plus septentrionale de Finlande, au bord d’un grand lac. Calme.',
       },
     },
     placeImageAlt: '{place}, Laponie finlandaise',
