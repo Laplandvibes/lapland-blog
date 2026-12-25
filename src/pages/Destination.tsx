@@ -25,6 +25,7 @@ import PageBreadcrumb from '../components/PageBreadcrumb';
 import { destinationBySlug, placeName, stayUrl, postMatchesDestination } from '../data/destinations';
 import { destinationDescription } from '../data/destinationMeta.mjs';
 import { networkLinksFor } from '../data/destinationLinks';
+import { sisterHref } from '../lib/sisterHref';
 import { usePosts } from '../hooks/usePosts';
 import { useSeo, canonicalUrl } from '../lib/seo';
 import { useJsonLd, breadcrumbSchema } from '../lib/jsonld';
@@ -49,7 +50,7 @@ export default function Destination() {
 
   // Kohteen merkinnät: tagi täsmää slugiin. Sama sääntö kuin listasivun laskuri.
   const omat = d ? posts.filter((p) => postMatchesDestination(p.tags, d.slug)) : [];
-  const verkosto = d ? networkLinksFor(d.slug) : [];
+  const verkosto = d ? networkLinksFor(d.slug).map((l) => ({ ...l, url: sisterHref(l.url, lang) })) : [];
 
   useSeo({
     // Otsikko ja kuvaus samoilla funktioilla kuin esirenderöidyssä HTML:ssä: scripts/gen-page-meta.mjs
